@@ -8,7 +8,6 @@ lme_id,lme_name,specieskey,species,reappearance_year,years_without_occurrences
 14,Iberian Coastal,3RX8S,Lagocephalus lagocephalus,2023,6
 14,Iberian Coastal,3YMHW,Mecynocera clausi,2023,20
 14,Iberian Coastal,45GCS,Mytilaster minimus,2024,13
-14,Iberian Coastal,48GMW,Ocinebrellus inornatus,2023,11
 14,Iberian Coastal,4HVX7,Pilumnus spinifer,2025,7
 14,Iberian Coastal,4Q2NB,Pteroplatytrygon violacea,2023,25
 14,Iberian Coastal,52G32,Steromphala adansonii,2024,29
@@ -22,6 +21,7 @@ lme_id,lme_name,specieskey,species,reappearance_year,years_without_occurrences
 14,Iberian Coastal,7GD2B,Zebrus zebrus,2026,5
 14,Iberian Coastal,7T8BH,Steromphala albida,2024,6
 14,Iberian Coastal,85LGZ,Alpheus dentipes,2024,9
+14,Iberian Coastal,BSQH5,Watersipora subatra,2022,9
 14,Iberian Coastal,FQ22,Aplus dorbignyi,2022,7
 14,Iberian Coastal,GVW7,Artemia monica,2024,9
 14,Iberian Coastal,KZNMP,Anisakis simplex,2024,21
@@ -38,12 +38,13 @@ lme_id,lme_name,specieskey,species,reappearance_year,years_without_occurrences
 14,Iberian Coastal,TPL45,Tripos candelabrus,2023,17
 6,Celtic-Biscay Shelf,38QWY,Ectopleura crocea,2025,6
 6,Celtic-Biscay Shelf,38VVF,Einhornia crustulenta,2023,6
+6,Celtic-Biscay Shelf,3LGQ4,Hexaplex trunculus,2022,45
 6,Celtic-Biscay Shelf,45GDG,Mytilicola intestinalis,2022,19
 6,Celtic-Biscay Shelf,47YWT,Nototeredo norvagica,2024,16
 6,Celtic-Biscay Shelf,4MYY7,Prosuberites longispinus,2023,8
 6,Celtic-Biscay Shelf,4P8K7,Pseudopolydora paucibranchiata,2025,5
 6,Celtic-Biscay Shelf,4PTR3,Pteria hirundo,2023,6
-6,Celtic-Biscay Shelf,4Q2NB,Pteroplatytrygon violacea,2024,22
+6,Celtic-Biscay Shelf,4Q2NB,Pteroplatytrygon violacea,2023,21
 6,Celtic-Biscay Shelf,4RLZ3,Rathkea octopunctata,2023,25
 6,Celtic-Biscay Shelf,4SBRY,Rhithropanopeus harrisii,2025,5
 6,Celtic-Biscay Shelf,5942D,Tritia corniculum,2025,6
@@ -80,7 +81,6 @@ lme_id,lme_name,specieskey,species,reappearance_year,years_without_occurrences
 13,Mediterranean Sea,3M8HL,Holocentrus adscensionis,2022,6
 13,Mediterranean Sea,3RX8S,Lagocephalus lagocephalus,2023,7
 13,Mediterranean Sea,3VNRQ,Littorina saxatilis,2023,5
-13,Mediterranean Sea,3WDNK,Luidia atlantidea,2025,6
 13,Mediterranean Sea,3ZXTD,Mesanthura romulea,2022,9
 13,Mediterranean Sea,4B8RR,Oulastrea crispata,2022,5
 13,Mediterranean Sea,4C6BZ,Palola valida,2023,5
@@ -131,9 +131,11 @@ lme_id,lme_name,specieskey,species,reappearance_year,years_without_occurrences
 13,Mediterranean Sea,84W95,Alpheus rapacida,2026,6
 13,Mediterranean Sea,9D6VS,Pseudorhaphitoma iodolabiata,2022,5
 13,Mediterranean Sea,9XW7R,Penaeus semisulcatus,2022,5
+13,Mediterranean Sea,BGWB,Alburnus albidus,2022,9
 13,Mediterranean Sea,BJ2FD,Acanthosepion pharaonis,2025,23
 13,Mediterranean Sea,BT776,Novafabricia infratorquata,2022,22
 13,Mediterranean Sea,C2CZ6,Culicoides paolae,2026,5
+13,Mediterranean Sea,CKRG,Ambassis dussumieri,2026,5
 13,Mediterranean Sea,D58JX,Cryptocentrus steinhardti,2025,7
 13,Mediterranean Sea,D58SP,Ninnigobius canestrinii,2026,17
 13,Mediterranean Sea,D5GYD,Planiliza carinata,2026,9
@@ -152,6 +154,7 @@ lme_id,lme_name,specieskey,species,reappearance_year,years_without_occurrences
 13,Mediterranean Sea,SSBW9,Solieria filiformis,2022,28
 13,Mediterranean Sea,T33WY,Stator limbatus,2022,5
 13,Mediterranean Sea,TCCG7,Steromphala adriatica,2024,6
+13,Mediterranean Sea,TDQL,Chaetopleura angulata,2023,46
 13,Mediterranean Sea,V6VBQ,Scrippsiella trochoidea,2022,6
 13,Mediterranean Sea,ZVR6,Cryptocentrus caeruleopunctatus,2024,9
 13,Mediterranean Sea,ZZGC,Cryptorchestia cavimana,2023,6
@@ -200,8 +203,10 @@ lme_id,lme_name,specieskey,species,reappearance_year,years_without_occurrences
 3,North Sea,4RJGP,Rapana venosa,2025,5
 3,North Sea,538B5,Styela plicata,2022,6
 3,North Sea,57GVZ,Tortanus discaudatus,2022,5
+3,North Sea,5BBY8,Vibrio vulnificus,2024,9
+3,North Sea,6BBR8,Craspedacusta sowerbii,2024,12
 3,North Sea,6KXKC,Haliclystus salpinx,2024,9
-3,North Sea,6KZCH,Haliotis tuberculata,2026,23
+3,North Sea,6KZCH,Haliotis tuberculata,2026,22
 3,North Sea,6MJMD,Hydroides elegans,2023,6
 3,North Sea,6MJNS,Hydroides ezoensis,2023,5
 3,North Sea,732CQ,Lulwoana uniseptata,2023,7
@@ -214,6 +219,7 @@ lme_id,lme_name,specieskey,species,reappearance_year,years_without_occurrences
 3,North Sea,KZNMP,Anisakis simplex,2022,25
 3,North Sea,L4ZLV,Acrothrix gracilis,2022,6
 3,North Sea,LR6LG,Antithamnion densum,2023,6
+3,North Sea,LT58,Biflustra grandicella,2026,5
 3,North Sea,ML9NC,Chondria coerulescens,2023,7
 3,North Sea,MLBPV,Cladosiphon zosterae,2022,17
 3,North Sea,N7CDK,Dictyocha octonaria,2025,8
@@ -253,6 +259,7 @@ lme_id,lme_name,specieskey,species,reappearance_year,years_without_occurrences
 1,Baltic Sea,73MKC,Moerisia inkermanica,2024,5
 1,Baltic Sea,9GR49,Palaemon macrodactylus,2024,6
 1,Baltic Sea,FCS5,Aphelochaeta marioni,2023,19
+1,Baltic Sea,LBK7M,Agarophyton vermiculophyllum,2025,8
 1,Baltic Sea,S9XC,Centrolabrus exoletus,2024,5
 11,Black Sea,3GPR2,Gobius cruentatus,2023,6
 11,Black Sea,3VKQK,Lithognathus mormyrus,2022,6
@@ -270,5 +277,5 @@ lme_id,lme_name,specieskey,species,reappearance_year,years_without_occurrences
 11,Black Sea,H63Z,Ascidiella aspersa,2025,6
 11,Black Sea,LYSK,Blackfordia virginica,2024,10
 11,Black Sea,MPRR,Botryllus schlosseri,2023,7
-11,Black Sea,R48N,Carcinus maenas,2026,7
-11,Black Sea,SNWF,Ceratophyllum submersum,2022,17
+11,Black Sea,R48N,Carcinus maenas,2026,27
+11,Black Sea,SNWF,Ceratophyllum submersum,2022,43

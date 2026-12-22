@@ -1,200 +1,201 @@
 lme_id,lme_name,specieskey,species_name,weighted_em_status,model,growth
-1,Baltic Sea,59JTZ,Tubificoides heterochaetus,31.5,GAM,1.2883195474587799
-1,Baltic Sea,3VNQM,Littorina obtusata,31.5,GAM,1.259704896537364
-1,Baltic Sea,LBG2M,Apedinella radians,31.5,GAM,1.1145236014039281
-1,Baltic Sea,RWNKZ,Prorocentrum cordatum,31.5,GAM,1.0915563482256885
-1,Baltic Sea,B29V,Agonus cataphractus,31.5,GAM,1.0818977431905887
-1,Baltic Sea,BSN6,Alitta succinea,31.5,GAM,1.0325664144937343
+1,Baltic Sea,59JTZ,Tubificoides heterochaetus,31.5,GAM,1.288525154697454
+1,Baltic Sea,3VNQM,Littorina obtusata,31.5,GAM,1.2373192197004905
+1,Baltic Sea,LBG2M,Apedinella radians,31.5,GAM,1.1156898886286146
+1,Baltic Sea,RWNKZ,Prorocentrum cordatum,31.5,GAM,1.0915287371153461
+1,Baltic Sea,B29V,Agonus cataphractus,31.5,GAM,1.0815472269027633
+1,Baltic Sea,BSN6,Alitta succinea,31.5,GAM,1.032717932764742
 1,Baltic Sea,3KP8C,Hemigrapsus takanoi,28.5,GAM,
 1,Baltic Sea,L26KD,Hemigrapsus sanguineus,24.5,decision rules,
 1,Baltic Sea,7369N,Marenzelleria arctia,23,decision rules,
-1,Baltic Sea,4RF6D,Rangia cuneata,22.5,GAM,0.9334734906698804
-1,Baltic Sea,4L63D,Polydora cornuta,22.5,GAM,0.8845191696554534
+1,Baltic Sea,4RF6D,Rangia cuneata,22.5,GAM,0.9343636651552457
+1,Baltic Sea,4L63D,Polydora cornuta,22.5,GAM,0.8032834885831521
 1,Baltic Sea,3KQ9P,Hemimysis anomala,21,decision rules,
 1,Baltic Sea,53ML9,Syllidia armata,20,decision rules,
+1,Baltic Sea,78832,Pontogammarus robustoides,19.5,GAM,1.2816470548656989
 1,Baltic Sea,52X2B,Streblospio benedicti,19.5,GAM,1.0606445891629281
-1,Baltic Sea,6YRDJ,Sinelobus vanhaareni,18,GAM,0.9761935848858684
-1,Baltic Sea,PGMCT,Fucus serratus,18,GAM,0.7333263724086884
+1,Baltic Sea,6YRDJ,Sinelobus vanhaareni,18,GAM,0.9781420534161227
+1,Baltic Sea,PGMCT,Fucus serratus,18,GAM,0.7330609070642189
 1,Baltic Sea,3H7P6,Grandidierella japonica,17,GAM,0.859724792093216
 1,Baltic Sea,364SQ,Dikerogammarus villosus,15,decision rules,
-1,Baltic Sea,7RH6D,Haminella solitaria,14,GAM,1.6857839421438996
 1,Baltic Sea,4D4F3,Paranais frici,11,GAM,0.9836955981952072
-1,Baltic Sea,32WFN,Cyclopterus lumpus,10.5,GAM,0.9420764450226445
-1,Baltic Sea,44RHY,Mya arenaria,10.5,GAM,0.9230832536073259
-1,Baltic Sea,7CXK2,Tubificoides benedii,10.5,GAM,0.9037889109421934
-1,Baltic Sea,472YS,Nephtys ciliata,10.5,GAM,0.8800212440703002
-1,Baltic Sea,7935Q,Rana dalmatina,10.5,GAM,0.8105867625831694
-1,Baltic Sea,446DR,Monocorophium insidiosum,10.5,GAM,0.8035378288538744
-1,Baltic Sea,36PZC,Dipolydora quadrilobata,6,GAM,0.8129016152493186
-1,Baltic Sea,6RW9X,Neogobius melanostomus,6,GAM,0.8124712901286114
-1,Baltic Sea,5XQWG,Chelicorophium curvispinum,6,GAM,0.45214815055718416
-1,Baltic Sea,M8HY,Boccardiella ligerica,4.5,GAM,0.8737571987088802
-1,Baltic Sea,3JBV8,Halichoerus grypus,0,GAM,0.8855593043574562
-1,Baltic Sea,NFDLC,Dinobryon faculiferum,0,GAM,0.83369555412955
-1,Baltic Sea,9GQWD,Palaemon elegans,0,GAM,0.8198330273794808
-1,Baltic Sea,TPF2X,Vertebrata fucoides,0,GAM,0.785701148222102
-1,Baltic Sea,MPMVS,Ceramium tenuicorne,0,GAM,0.7136167636137277
-1,Baltic Sea,TB5V,Chaetoceros lorenzianus,0,GAM,0.6942041033329649
-1,Baltic Sea,NFCHP,Ectocarpus siliculosus,0,GAM,0.6798848390020862
-1,Baltic Sea,6B288,Cordylophora caspia,0,GAM,0.6764348382910209
-1,Baltic Sea,6R5XM,Marenzelleria neglecta,0,GAM,0.6475305781824467
-1,Baltic Sea,SSYB,Cercopagis pengoi,0,GAM,0.6278966848715555
-1,Baltic Sea,3DGBC,Evadne anonyx,0,GAM,0.5797693007706111
+1,Baltic Sea,32WFN,Cyclopterus lumpus,10.5,GAM,0.9407620710013301
+1,Baltic Sea,44RHY,Mya arenaria,10.5,GAM,0.9222951039293285
+1,Baltic Sea,7CXK2,Tubificoides benedii,10.5,GAM,0.9030862431090255
+1,Baltic Sea,472YS,Nephtys ciliata,10.5,GAM,0.8796562368162717
+1,Baltic Sea,7935Q,Rana dalmatina,10.5,GAM,0.8097504161181923
+1,Baltic Sea,446DR,Monocorophium insidiosum,10.5,GAM,0.8035000228556293
+1,Baltic Sea,7RH6D,Haminella solitaria,9.5,GAM,1.6857839421438996
+1,Baltic Sea,36PZC,Dipolydora quadrilobata,6,GAM,0.8128023757668807
+1,Baltic Sea,6RW9X,Neogobius melanostomus,6,GAM,0.8118351553887867
+1,Baltic Sea,M8HY,Boccardiella ligerica,4.5,GAM,0.8730809480138985
+1,Baltic Sea,5XQWG,Chelicorophium curvispinum,3.5,GAM,0.4558329265245977
+1,Baltic Sea,3JBV8,Halichoerus grypus,2.5,GAM,0.9000688394584724
+1,Baltic Sea,NFDLC,Dinobryon faculiferum,0,GAM,0.833497250877178
+1,Baltic Sea,9GQWD,Palaemon elegans,0,GAM,0.8212840382532565
+1,Baltic Sea,TPF2X,Vertebrata fucoides,0,GAM,0.7855687573260799
+1,Baltic Sea,MPMVS,Ceramium tenuicorne,0,GAM,0.7090219140276381
+1,Baltic Sea,TB5V,Chaetoceros lorenzianus,0,GAM,0.6939834778398777
+1,Baltic Sea,NFCHP,Ectocarpus siliculosus,0,GAM,0.6801778011385655
+1,Baltic Sea,6B288,Cordylophora caspia,0,GAM,0.6764083839723257
+1,Baltic Sea,6R5XM,Marenzelleria neglecta,0,GAM,0.6472141684662263
+1,Baltic Sea,SSYB,Cercopagis pengoi,0,GAM,0.6271268047663915
+1,Baltic Sea,3DGBC,Evadne anonyx,0,GAM,0.5832424481387535
 1,Baltic Sea,T8WJW,Thalassiosira nordenskioeldii,0,GAM,0.5436514958130031
-1,Baltic Sea,4NQJ3,Pseudocalanus elongatus,0,GAM,0.4942342630284822
-1,Baltic Sea,6B28S,Coregonus maraena,0,GAM,0.25286619655535086
-3,North Sea,4RF6D,Rangia cuneata,31.5,GAM,1.268472364568066
-3,North Sea,L26KD,Hemigrapsus sanguineus,31.5,GAM,1.2506712770779569
-3,North Sea,NFCHP,Ectocarpus siliculosus,31.5,GAM,1.222756458504831
-3,North Sea,358C6,Diadumene lineata,31.5,GAM,1.190025560092708
-3,North Sea,3KP8C,Hemigrapsus takanoi,31.5,GAM,1.156757409874914
-3,North Sea,N4VRP,Codium fragile,31.5,GAM,1.1433673571351892
-3,North Sea,7WLRT,Procambarus clarkii,31.5,GAM,1.1322926413564283
-3,North Sea,4FDSH,Petricolaria pholadiformis,31.5,GAM,1.1309818001129643
-3,North Sea,MPNZ,Botrylloides violaceus,31.5,GAM,1.1160786680044539
-3,North Sea,PGHVY,Fucus distichus,31.5,GAM,1.0899356782674299
-3,North Sea,9GQWD,Palaemon elegans,31.5,GAM,1.0789269946935842
-3,North Sea,6RVDM,Necora puber,31.5,GAM,1.077286191811545
-3,North Sea,M9Y66,Caulacanthus okamurae,31.5,GAM,1.0739549242067745
-3,North Sea,QJMH2,Megabalanus tintinnabulum,31.5,GAM,1.073805993259638
-3,North Sea,MPMVS,Ceramium tenuicorne,31.5,GAM,1.0611387446272753
-3,North Sea,3ZTFD,Mercenaria mercenaria,31.5,GAM,1.0394966424352652
+1,Baltic Sea,4NQJ3,Pseudocalanus elongatus,0,GAM,0.4940976611655031
+1,Baltic Sea,6B28S,Coregonus maraena,0,GAM,0.23108149550062396
+3,North Sea,4RF6D,Rangia cuneata,31.5,GAM,1.2911643291921115
+3,North Sea,L26KD,Hemigrapsus sanguineus,31.5,GAM,1.2504096084424456
+3,North Sea,358C6,Diadumene lineata,31.5,GAM,1.2019124668894337
+3,North Sea,7C6PW,Thecacera pennigera,31.5,GAM,1.1649729909722935
+3,North Sea,3KP8C,Hemigrapsus takanoi,31.5,GAM,1.1598746874965327
+3,North Sea,N4VRP,Codium fragile,31.5,GAM,1.1442494548879651
+3,North Sea,4FDSH,Petricolaria pholadiformis,31.5,GAM,1.1302095821887395
+3,North Sea,7WLRT,Procambarus clarkii,31.5,GAM,1.1295599956418847
+3,North Sea,MPNZ,Botrylloides violaceus,31.5,GAM,1.1249682475165645
+3,North Sea,M9Y66,Caulacanthus okamurae,31.5,GAM,1.0957880928556003
+3,North Sea,PGHVY,Fucus distichus,31.5,GAM,1.0860941401680402
+3,North Sea,9GQWD,Palaemon elegans,31.5,GAM,1.080634542850953
+3,North Sea,6RVDM,Necora puber,31.5,GAM,1.0773400220545533
+3,North Sea,QJMH2,Megabalanus tintinnabulum,31.5,GAM,1.0749117760705709
+3,North Sea,MPMVS,Ceramium tenuicorne,31.5,GAM,1.061951524051492
 3,North Sea,PGJ56,Fucus evanescens,31.5,GAM,1.0353511587988193
-3,North Sea,44RHY,Mya arenaria,31.5,GAM,1.027640928593515
-3,North Sea,3VNQM,Littorina obtusata,31.5,GAM,1.0215736054170779
+3,North Sea,3ZTFD,Mercenaria mercenaria,31.5,GAM,1.0332498231875598
+3,North Sea,44RHY,Mya arenaria,31.5,GAM,1.0274299392548136
+3,North Sea,3VNQM,Littorina obtusata,31.5,GAM,1.0217829588383291
 3,North Sea,M8HX,Boccardiella hamata,31.5,decision rules,
-3,North Sea,4L669,Polydora websteri,26,GAM,
-3,North Sea,7C6PW,Thecacera pennigera,25.5,GAM,1.1557330953317912
+3,North Sea,3HRQS,Gymnodinium catenatum,27.5,GAM,1.4056607472709277
+3,North Sea,NFCHP,Ectocarpus siliculosus,26.5,GAM,1.2269912169052701
+3,North Sea,46FZP,Neodexiospira brasiliensis,24.5,decision rules,
 3,North Sea,B3YKX,Pagurus longicarpus,24.5,decision rules,
 3,North Sea,MMQ75,Balanus glandula,23.5,decision rules,
-3,North Sea,42Z4T,Micromesistius poutassou,22.5,GAM,0.9699410371551737
-3,North Sea,RZPNM,Porphyra umbilicalis,22.5,GAM,0.9642750475305715
-3,North Sea,6HVS2,Ficopomatus enigmaticus,22.5,GAM,0.9223339617784784
-3,North Sea,PGMCT,Fucus serratus,22.5,GAM,0.8882230661019196
-3,North Sea,TVBX,Chelon labrosus,22.5,GAM,0.8495101565989356
-3,North Sea,3HRQS,Gymnodinium catenatum,22.5,GAM,0.45433280947027704
+3,North Sea,L97ZS,Agardhiella subulata,22.5,GAM,1.1399797187577287
+3,North Sea,6HVS2,Ficopomatus enigmaticus,22.5,GAM,0.965200723129431
+3,North Sea,RZPNM,Porphyra umbilicalis,22.5,GAM,0.9639776734905472
+3,North Sea,PGMCT,Fucus serratus,22.5,GAM,0.8880688596864154
+3,North Sea,TVBX,Chelon labrosus,22.5,GAM,0.8496387064652404
 3,North Sea,3BT78,Euchone incolor,22.5,decision rules,
 3,North Sea,6GNYR,Ericthonius didymus,22.5,decision rules,
 3,North Sea,4924M,Oithona davisae,22,GAM,1.023056561579583
-3,North Sea,46FZP,Neodexiospira brasiliensis,22,decision rules,
+3,North Sea,4L669,Polydora websteri,21,decision rules,
 3,North Sea,66DTZ,Ammothea hilgendorfi,19.5,GAM,1.1833506082185659
-3,North Sea,L97ZS,Agardhiella subulata,19.5,GAM,1.1272817428192072
-3,North Sea,Q76B,Calyptraea chinensis,19.5,GAM,1.0476251804306607
-3,North Sea,BSQH5,Watersipora subatra,18.5,decision rules,
+3,North Sea,Q76B,Calyptraea chinensis,19.5,GAM,1.0449239004382704
 3,North Sea,TC9N,Chaetogammarus ischnus,18.5,decision rules,
-3,North Sea,446DR,Monocorophium insidiosum,18,GAM,0.9301875117081092
+3,North Sea,446DR,Monocorophium insidiosum,18,GAM,0.9327531246407206
 3,North Sea,564M4,Tharyx killariensis,18,GAM,0.7886006452354778
-3,North Sea,GWSX,Artemisia princeps,18,decision rules,
-3,North Sea,4YF8Y,Sparus aurata,17.5,decision rules,
 3,North Sea,79WZK,Schizoporella japonica,15.5,decision rules,
 3,North Sea,7RH6D,Haminella solitaria,15,GAM,3.986155382269055
 3,North Sea,6YRDJ,Sinelobus vanhaareni,15,decision rules,
 3,North Sea,9C5J,Acipenser gueldenstaedtii,15,decision rules,
 3,North Sea,MPMSH,Ceramium sungminbooi,14.5,decision rules,
-3,North Sea,6RW9X,Neogobius melanostomus,13.5,GAM,0.7973079919929451
+3,North Sea,6RW9X,Neogobius melanostomus,13.5,GAM,0.8113600598968532
 3,North Sea,L9NRY,Alexandrium minutum,13.5,GAM,
-3,North Sea,6MSH5,Ianiropsis serricaudis,13.5,decision rules,
 3,North Sea,LWYX,Bispira polyomma,13,GAM,1.024130458203756
+3,North Sea,48GMW,Ocinebrellus inornatus,13,GAM,0.9739019852732321
+3,North Sea,6MSH5,Ianiropsis serricaudis,13,decision rules,
 3,North Sea,3K4QF,Heleobia charruana,12.5,GAM,1.1862466079100829
-3,North Sea,53D7D,Suberites massa,11.5,GAM,0.5048792858152914
-3,North Sea,5CS3F,Yoldia limatula,11,GAM,1.463809025235467
+3,North Sea,MR4G,Bougainvillia muscus,12.5,GAM,1.0122646095919319
+3,North Sea,53D7D,Suberites massa,11.5,GAM,0.5083391271322172
+3,North Sea,5CS3F,Yoldia limatula,11,GAM,1.4038320746659585
 3,North Sea,PTTWN,Hobaniella longicruris,11,GAM,0.5759590314876748
-3,North Sea,6B288,Cordylophora caspia,10.5,GAM,1.000724827964347
-3,North Sea,MR4G,Bougainvillia muscus,10.5,GAM,1.0003488056072543
-3,North Sea,5387D,Styela clava,10.5,GAM,0.9889925756324165
-3,North Sea,69QWD,Chelidonichthys lucerna,10.5,GAM,0.987015257727169
+3,North Sea,6B288,Cordylophora caspia,10.5,GAM,1.0013674894155815
+3,North Sea,5387D,Styela clava,10.5,GAM,0.989442552839483
+3,North Sea,69QWD,Chelidonichthys lucerna,10.5,GAM,0.9870741305045527
 3,North Sea,3NHYZ,Hymeniacidon perlevis,10.5,GAM,0.9868197553715817
-3,North Sea,LSKVH,Austrominius modestus,10.5,GAM,0.9674070886925911
-3,North Sea,3JBV8,Halichoerus grypus,10.5,GAM,0.9631914964391837
-3,North Sea,B29V,Agonus cataphractus,10.5,GAM,0.9479412916642914
+3,North Sea,42Z4T,Micromesistius poutassou,10.5,GAM,0.9695342861385098
+3,North Sea,3JBV8,Halichoerus grypus,10.5,GAM,0.9688986305201713
+3,North Sea,LSKVH,Austrominius modestus,10.5,GAM,0.9677459876938663
+3,North Sea,B29V,Agonus cataphractus,10.5,GAM,0.947692946541423
 3,North Sea,PHYYY,Halosiphon tomentosus,10.5,GAM,0.9351242596018977
 3,North Sea,MPMK,Botrylloides diegensis,10.5,GAM,0.928800839956778
-3,North Sea,LQ348,Asparagopsis armata,10.5,GAM,0.927505804198196
-3,North Sea,688WN,Atherina boyeri,10.5,GAM,0.9219083514667585
-3,North Sea,T8WJW,Thalassiosira nordenskioeldii,10.5,GAM,0.9187886175159359
+3,North Sea,688WN,Atherina boyeri,10.5,GAM,0.9228354828119127
 3,North Sea,RRT64,Polysiphonia senticulosa,10.5,GAM,0.9186312346656788
+3,North Sea,BSN6,Alitta succinea,10.5,GAM,0.9181422050525345
+3,North Sea,T8WJW,Thalassiosira nordenskioeldii,10.5,GAM,0.916212074414549
+3,North Sea,65BGC,Aetea truncata,10.5,GAM,0.9061541947239311
 3,North Sea,RVKDP,Pronoctiluca pelagica,10.5,GAM,0.9047285184648267
-3,North Sea,PS2Z,Calliostoma zizyphinum,10.5,GAM,0.9021371594843884
-3,North Sea,5ZYZX,Corbicula fluminalis,10.5,GAM,0.8980593926553382
-3,North Sea,7CXK2,Tubificoides benedii,10.5,GAM,0.8964420176831105
-3,North Sea,FNWY,Aplidium glabrum,10.5,GAM,0.8956655665591996
-3,North Sea,65BGC,Aetea truncata,10.5,GAM,0.8942563009111646
+3,North Sea,PS2Z,Calliostoma zizyphinum,10.5,GAM,0.9012950550852089
+3,North Sea,5ZYZX,Corbicula fluminalis,10.5,GAM,0.9002010301430676
+3,North Sea,7CXK2,Tubificoides benedii,10.5,GAM,0.8965934087363396
+3,North Sea,FNWY,Aplidium glabrum,10.5,GAM,0.8944026672002287
 3,North Sea,364SQ,Dikerogammarus villosus,10.5,GAM,0.891773155531063
-3,North Sea,TRJJ4,Undaria pinnatifida,10.5,GAM,0.8819049216373069
-3,North Sea,VJY5B,Lessardia elongata,10.5,GAM,0.8803840279245684
-3,North Sea,4HVTW,Pilumnus hirtellus,10.5,GAM,0.8701959707866038
+3,North Sea,TRJJ4,Undaria pinnatifida,10.5,GAM,0.8817634817189685
+3,North Sea,VJY5B,Lessardia elongata,10.5,GAM,0.8799497849298017
+3,North Sea,4HVTW,Pilumnus hirtellus,10.5,GAM,0.8669580909422951
 3,North Sea,NPRJ,Bugula neritina,10.5,GAM,0.8585840018800861
 3,North Sea,43VGP,Molgula manhattensis,10.5,GAM,0.8435893286606905
-3,North Sea,6R5XM,Marenzelleria neglecta,10.5,GAM,0.8386565175792309
-3,North Sea,472YS,Nephtys ciliata,10.5,GAM,0.8311774521957194
-3,North Sea,M8HY,Boccardiella ligerica,10.5,GAM,0.8146384337967579
-3,North Sea,4NQJ3,Pseudocalanus elongatus,10.5,GAM,0.7288194441250547
-3,North Sea,6WGQH,Pseudopotamilla reniformis,10.5,GAM,0.6846548536340099
-3,North Sea,5XNK6,Chaetoceros concavicornis,10.5,GAM,0.6670825660589771
+3,North Sea,6R5XM,Marenzelleria neglecta,10.5,GAM,0.840321603164804
+3,North Sea,472YS,Nephtys ciliata,10.5,GAM,0.8305284691559335
+3,North Sea,M8HY,Boccardiella ligerica,10.5,GAM,0.8251184757775617
+3,North Sea,4YF8Y,Sparus aurata,10.5,GAM,0.8040728744487983
+3,North Sea,4NQJ3,Pseudocalanus elongatus,10.5,GAM,0.7281040810627074
+3,North Sea,6WGQH,Pseudopotamilla reniformis,10.5,GAM,0.6852417357029627
+3,North Sea,5XNK6,Chaetoceros concavicornis,10.5,GAM,0.6769386423819606
 3,North Sea,3KQ9P,Hemimysis anomala,10.5,decision rules,
-3,North Sea,P6PPT,Gelidium vagum,9.5,GAM,1.6265331339337292
-3,North Sea,5XQWG,Chelicorophium curvispinum,8,GAM,0.7320445253176155
 3,North Sea,6MW6C,Incisocalliope aestuarius,8,GAM,0.6153748324347299
-3,North Sea,7935Q,Rana dalmatina,8,GAM,0.6099002393445979
-3,North Sea,BSN6,Alitta succinea,6,GAM,0.9173402480538821
-3,North Sea,QSCF,Caprella mutica,6,GAM,0.8536623578890259
-3,North Sea,TPF2X,Vertebrata fucoides,6,GAM,0.8380933941116274
+3,North Sea,QSCF,Caprella mutica,6,GAM,0.853715144833486
+3,North Sea,TPF2X,Vertebrata fucoides,6,GAM,0.8380476130766921
 3,North Sea,4VRP9,Scolelepis korsuni,6,GAM,0.8142777123889744
-3,North Sea,53ML9,Syllidia armata,6,GAM,0.8120065848393632
-3,North Sea,TB5V,Chaetoceros lorenzianus,6,GAM,0.7761728382552157
-3,North Sea,NNFVY,Dasya baillouviana,6,GAM,0.6915390395493998
-3,North Sea,Q9BCD,Karenia mikimotoi,6,GAM,0.5245218027651943
-3,North Sea,RWNKZ,Prorocentrum cordatum,4.5,GAM,0.9397170468415651
-3,North Sea,SHPCB,Rhizosolenia setigera,4.5,GAM,0.9255528955336905
-3,North Sea,32WFN,Cyclopterus lumpus,4.5,GAM,0.9041352527465863
-3,North Sea,LBG2M,Apedinella radians,4.5,GAM,0.8864240274695875
-3,North Sea,Q2LNR,Lennoxia faveolata,4.5,GAM,0.7700310769528189
+3,North Sea,53ML9,Syllidia armata,6,GAM,0.8109822852376832
+3,North Sea,TB5V,Chaetoceros lorenzianus,6,GAM,0.7775380509937703
+3,North Sea,5XQWG,Chelicorophium curvispinum,6,GAM,0.7294514637455219
+3,North Sea,GWSX,Artemisia princeps,6,GAM,0.716559657825786
+3,North Sea,NNFVY,Dasya baillouviana,6,GAM,0.6941527593430737
+3,North Sea,7935Q,Rana dalmatina,6,GAM,0.6070258393191631
+3,North Sea,Q9BCD,Karenia mikimotoi,6,GAM,0.5245982806583305
+3,North Sea,P6PPT,Gelidium vagum,5,GAM,1.6265331339337292
+3,North Sea,RWNKZ,Prorocentrum cordatum,4.5,GAM,0.9392258922414062
+3,North Sea,SHPCB,Rhizosolenia setigera,4.5,GAM,0.9249483659671884
+3,North Sea,32WFN,Cyclopterus lumpus,4.5,GAM,0.9042073041485431
+3,North Sea,LBG2M,Apedinella radians,4.5,GAM,0.8868423724092728
+3,North Sea,Q2LNR,Lennoxia faveolata,4.5,GAM,0.769786846607967
 3,North Sea,Q9CYR,Karlodinium veneficum,4.5,GAM,0.7634449665378079
-3,North Sea,NFDLC,Dinobryon faculiferum,1,GAM,0.8972435740720829
-3,North Sea,4L63D,Polydora cornuta,0,GAM,0.9196155506782743
-3,North Sea,36PZC,Dipolydora quadrilobata,0,GAM,0.8665820643717899
-3,North Sea,52X2B,Streblospio benedicti,0,GAM,0.8328243053797961
-3,North Sea,4VRNP,Scolelepis bonnieri,0,GAM,0.820164699028958
-3,North Sea,59K2N,Tubularia indivisa,0,GAM,0.8189086974440188
-3,North Sea,RDJPC,Peridiniella danica,0,GAM,0.7317416081926879
-3,North Sea,3H7P6,Grandidierella japonica,0,GAM,0.7108908725917916
-3,North Sea,SHPG2,Rhizosolenia styliformis,0,GAM,0.684971009976503
-3,North Sea,L9NW8,Alexandrium tamarense,0,GAM,0.682049542754846
-3,North Sea,7Q5KP,Antiopella cristata,0,GAM,0.6810976284192232
-3,North Sea,4VZML,Scruparia ambigua,0,GAM,0.6447660436237975
-3,North Sea,73P2T,Monocorophium sextonae,0,GAM,0.6428701407755034
-3,North Sea,4347F,Microporella ciliata,0,GAM,0.6353594747478091
-3,North Sea,44JYJ,Mulinia lateralis,0,GAM,0.5562197777799526
-3,North Sea,LWMWN,Asterionellopsis glacialis,0,GAM,0.5449465618146437
+3,North Sea,L9NW8,Alexandrium tamarense,3.5,GAM,0.6896200747866763
+3,North Sea,NFDLC,Dinobryon faculiferum,1,GAM,0.8972871819642317
+3,North Sea,4L63D,Polydora cornuta,0,GAM,0.9192305203182625
+3,North Sea,36PZC,Dipolydora quadrilobata,0,GAM,0.866210286422884
+3,North Sea,52X2B,Streblospio benedicti,0,GAM,0.8326107484951141
+3,North Sea,59K2N,Tubularia indivisa,0,GAM,0.8186722652219552
+3,North Sea,4VRNP,Scolelepis bonnieri,0,GAM,0.8168685776401765
+3,North Sea,RDJPC,Peridiniella danica,0,GAM,0.7318432130975581
+3,North Sea,3H7P6,Grandidierella japonica,0,GAM,0.6861968183121104
+3,North Sea,SHPG2,Rhizosolenia styliformis,0,GAM,0.6849609067908883
+3,North Sea,7Q5KP,Antiopella cristata,0,GAM,0.6667752884462385
+3,North Sea,4VZML,Scruparia ambigua,0,GAM,0.6518579931818487
+3,North Sea,4347F,Microporella ciliata,0,GAM,0.6475712102177283
+3,North Sea,73P2T,Monocorophium sextonae,0,GAM,0.6397076672960278
+3,North Sea,44JYJ,Mulinia lateralis,0,GAM,0.5563794886575605
+3,North Sea,LWMWN,Asterionellopsis glacialis,0,GAM,0.5447559414206619
 3,North Sea,36PZF,Dipolydora socialis,0,GAM,0.5322286669815827
-3,North Sea,4TV6Q,Sabellaria spinulosa,0,GAM,0.43609991936394876
+3,North Sea,4TV6Q,Sabellaria spinulosa,0,GAM,0.4358541207294884
 3,North Sea,SKMYS,Pterosperma cristatum,0,GAM,0.4133089860727516
-3,North Sea,SFKBR,Pseudochattonella verruculosa,0,GAM,0.293869863315678
+3,North Sea,SFKBR,Pseudochattonella verruculosa,0,GAM,0.29321474758457877
 3,North Sea,4NVZL,Pseudodiaptomus marinus,0,GAM,0.26426102852350847
+6,Celtic-Biscay Shelf,48GMW,Ocinebrellus inornatus,31.5,GAM,1.5621017139257907
 6,Celtic-Biscay Shelf,TB5V,Chaetoceros lorenzianus,31.5,GAM,1.3182981502947018
-6,Celtic-Biscay Shelf,L26KD,Hemigrapsus sanguineus,31.5,GAM,1.1810143275694447
 6,Celtic-Biscay Shelf,3HRQS,Gymnodinium catenatum,31.5,GAM,1.1600916415384734
-6,Celtic-Biscay Shelf,YSGX,Coryphoblennius galerita,31.5,GAM,1.1527325941137492
+6,Celtic-Biscay Shelf,L26KD,Hemigrapsus sanguineus,31.5,GAM,1.1573553965267585
+6,Celtic-Biscay Shelf,YSGX,Coryphoblennius galerita,31.5,GAM,1.1554217176056785
 6,Celtic-Biscay Shelf,6CY2M,Diplodus vulgaris,31.5,GAM,1.1353558305976774
-6,Celtic-Biscay Shelf,LQ348,Asparagopsis armata,31.5,GAM,1.1182316706710895
 6,Celtic-Biscay Shelf,NPRJ,Bugula neritina,31.5,GAM,1.1147777594453399
 6,Celtic-Biscay Shelf,Z8ZR,Craterolophus convolvulus,31.5,GAM,1.1020438313305378
-6,Celtic-Biscay Shelf,9GQWD,Palaemon elegans,31.5,GAM,1.082664446898505
-6,Celtic-Biscay Shelf,MPMK,Botrylloides diegensis,31.5,GAM,1.0759623130126992
+6,Celtic-Biscay Shelf,3T7JW,Lepadogaster candolii,31.5,GAM,1.0826451857582182
+6,Celtic-Biscay Shelf,9GQWD,Palaemon elegans,31.5,GAM,1.0826048021817298
+6,Celtic-Biscay Shelf,MPMK,Botrylloides diegensis,31.5,GAM,1.0766146924669298
+6,Celtic-Biscay Shelf,7935Q,Rana dalmatina,31.5,GAM,1.0745259934241227
 6,Celtic-Biscay Shelf,FNWY,Aplidium glabrum,31.5,GAM,1.0665933397315868
-6,Celtic-Biscay Shelf,7935Q,Rana dalmatina,31.5,GAM,1.0630021175439557
-6,Celtic-Biscay Shelf,4FDSH,Petricolaria pholadiformis,31.5,GAM,1.05876435408187
-6,Celtic-Biscay Shelf,PGHVY,Fucus distichus,31.5,GAM,1.0544439052718257
-6,Celtic-Biscay Shelf,MPNZ,Botrylloides violaceus,31.5,GAM,1.0293650626660071
+6,Celtic-Biscay Shelf,4FDSH,Petricolaria pholadiformis,31.5,GAM,1.0586250800335977
+6,Celtic-Biscay Shelf,PGHVY,Fucus distichus,31.5,GAM,1.0559973039690782
+6,Celtic-Biscay Shelf,MPNZ,Botrylloides violaceus,31.5,GAM,1.0327954845015102
 6,Celtic-Biscay Shelf,3ZTFD,Mercenaria mercenaria,28,GAM,
-6,Celtic-Biscay Shelf,3T7JW,Lepadogaster candolii,26.5,GAM,1.0833792794061707
-6,Celtic-Biscay Shelf,7C6PW,Thecacera pennigera,26.5,GAM,1.0830052536244406
-6,Celtic-Biscay Shelf,PGMCT,Fucus serratus,22.5,GAM,1.0095960947069302
-6,Celtic-Biscay Shelf,SXTX7,Sphaerococcus coronopifolius,22.5,GAM,1.004989063360965
-6,Celtic-Biscay Shelf,69QWD,Chelidonichthys lucerna,22.5,GAM,0.9977606668092899
-6,Celtic-Biscay Shelf,44RHY,Mya arenaria,22.5,GAM,0.9715616101915808
+6,Celtic-Biscay Shelf,7CWT9,Truncatella subcylindrica,23,decision rules,
+6,Celtic-Biscay Shelf,7C6PW,Thecacera pennigera,22.5,GAM,1.0830052536244406
+6,Celtic-Biscay Shelf,PGMCT,Fucus serratus,22.5,GAM,1.009792682493259
+6,Celtic-Biscay Shelf,SXTX7,Sphaerococcus coronopifolius,22.5,GAM,1.004122246189958
+6,Celtic-Biscay Shelf,69QWD,Chelidonichthys lucerna,22.5,GAM,0.9977052086129186
+6,Celtic-Biscay Shelf,44RHY,Mya arenaria,22.5,GAM,0.9714955409901482
 6,Celtic-Biscay Shelf,358C6,Diadumene lineata,22.5,GAM,0.9615935630490953
-6,Celtic-Biscay Shelf,3VNQM,Littorina obtusata,22.5,GAM,0.9494778881497768
+6,Celtic-Biscay Shelf,3VNQM,Littorina obtusata,22.5,GAM,0.9490460036952943
 6,Celtic-Biscay Shelf,4VRP9,Scolelepis korsuni,21,GAM,0.8067916823345371
 6,Celtic-Biscay Shelf,4RF6D,Rangia cuneata,19.5,GAM,1.368991991033508
 6,Celtic-Biscay Shelf,44JYJ,Mulinia lateralis,19.5,decision rules,
@@ -202,330 +203,326 @@ lme_id,lme_name,specieskey,species_name,weighted_em_status,model,growth
 6,Celtic-Biscay Shelf,79WZK,Schizoporella japonica,17.5,decision rules,
 6,Celtic-Biscay Shelf,LCHL9,Amphibalanus eburneus,17.5,decision rules,
 6,Celtic-Biscay Shelf,LWYX,Bispira polyomma,17.5,decision rules,
-6,Celtic-Biscay Shelf,BSQH5,Watersipora subatra,16.5,GAM,1.079890889975725
 6,Celtic-Biscay Shelf,6B288,Cordylophora caspia,15,decision rules,
-6,Celtic-Biscay Shelf,QSCF,Caprella mutica,13.5,GAM,0.9588142432161695
 6,Celtic-Biscay Shelf,4CMHV,Parablennius incognitus,13,decision rules,
 6,Celtic-Biscay Shelf,5D4CT,Zeuxo holdichi,12.5,decision rules,
 6,Celtic-Biscay Shelf,5BV6H,Watersipora subtorquata,11.5,GAM,0.4871762520802841
-6,Celtic-Biscay Shelf,RCDCN,Perforatus perforatus,10.5,GAM,0.9845652727587728
-6,Celtic-Biscay Shelf,7CWT9,Truncatella subcylindrica,10.5,GAM,0.9756234318772217
-6,Celtic-Biscay Shelf,MVLMW,Chthamalus stellatus,10.5,GAM,0.9274980669212356
-6,Celtic-Biscay Shelf,6HVS2,Ficopomatus enigmaticus,10.5,GAM,0.9203897148965727
-6,Celtic-Biscay Shelf,PS2Z,Calliostoma zizyphinum,10.5,GAM,0.9163893806245771
-6,Celtic-Biscay Shelf,LSKVH,Austrominius modestus,10.5,GAM,0.9078374317903126
-6,Celtic-Biscay Shelf,42Z4T,Micromesistius poutassou,10.5,GAM,0.9067455139525687
-6,Celtic-Biscay Shelf,59435,Tritia neritea,10.5,GAM,0.895848424075625
-6,Celtic-Biscay Shelf,SXGX,Cereus pedunculatus,10.5,GAM,0.8521887357359753
-6,Celtic-Biscay Shelf,7WLRT,Procambarus clarkii,10.5,GAM,0.84663271622956
-6,Celtic-Biscay Shelf,4YF8Y,Sparus aurata,10.5,GAM,0.7969067119509798
+6,Celtic-Biscay Shelf,RCDCN,Perforatus perforatus,10.5,GAM,0.9845060038239688
+6,Celtic-Biscay Shelf,QSCF,Caprella mutica,10.5,GAM,0.9593405819517292
+6,Celtic-Biscay Shelf,MVLMW,Chthamalus stellatus,10.5,GAM,0.9284699173280468
+6,Celtic-Biscay Shelf,LSKVH,Austrominius modestus,10.5,GAM,0.9209188050294417
+6,Celtic-Biscay Shelf,6HVS2,Ficopomatus enigmaticus,10.5,GAM,0.9200931348107536
+6,Celtic-Biscay Shelf,PS2Z,Calliostoma zizyphinum,10.5,GAM,0.9163514135594275
+6,Celtic-Biscay Shelf,42Z4T,Micromesistius poutassou,10.5,GAM,0.9066237708387715
+6,Celtic-Biscay Shelf,59435,Tritia neritea,10.5,GAM,0.8933923665197497
+6,Celtic-Biscay Shelf,SXGX,Cereus pedunculatus,10.5,GAM,0.8522161491274025
+6,Celtic-Biscay Shelf,7WLRT,Procambarus clarkii,10.5,GAM,0.8464515114556611
+6,Celtic-Biscay Shelf,4YF8Y,Sparus aurata,10.5,GAM,0.7934207749801351
 6,Celtic-Biscay Shelf,PKB9M,Grateloupia subpectinata,10.5,GAM,0.7477111998382938
 6,Celtic-Biscay Shelf,66DTZ,Ammothea hilgendorfi,10.5,GAM,0.702508675333928
 6,Celtic-Biscay Shelf,3D8MS,Eusarsiella zostericola,10.5,GAM,0.6482881989769573
 6,Celtic-Biscay Shelf,5CS3F,Yoldia limatula,10.5,decision rules,
+6,Celtic-Biscay Shelf,N4VRP,Codium fragile,9.5,GAM,1.0160817701267744
 6,Celtic-Biscay Shelf,6Z55C,Solea senegalensis,8,GAM,0.8755520782057545
-6,Celtic-Biscay Shelf,3NHYZ,Hymeniacidon perlevis,8,GAM,0.8356479834284265
-6,Celtic-Biscay Shelf,N4VRP,Codium fragile,6.5,GAM,1.013256488009459
-6,Celtic-Biscay Shelf,6RVDM,Necora puber,6,GAM,0.8273747618713073
-6,Celtic-Biscay Shelf,7Q5KP,Antiopella cristata,6,GAM,0.7863464681001158
-6,Celtic-Biscay Shelf,Q9BCD,Karenia mikimotoi,6,GAM,0.7739413537588449
-6,Celtic-Biscay Shelf,SHPCB,Rhizosolenia setigera,6,GAM,0.7536247294906069
-6,Celtic-Biscay Shelf,3JBV8,Halichoerus grypus,6,GAM,0.6015174714881676
+6,Celtic-Biscay Shelf,3NHYZ,Hymeniacidon perlevis,8,GAM,0.8348887688100088
+6,Celtic-Biscay Shelf,6RVDM,Necora puber,6,GAM,0.8271029815170401
+6,Celtic-Biscay Shelf,7Q5KP,Antiopella cristata,6,GAM,0.7859126223975442
+6,Celtic-Biscay Shelf,Q9BCD,Karenia mikimotoi,6,GAM,0.7739501752568297
+6,Celtic-Biscay Shelf,SHPCB,Rhizosolenia setigera,6,GAM,0.7534943584292771
 6,Celtic-Biscay Shelf,4FS5C,Phallusia mammillata,4.5,GAM,0.9991124027121074
-6,Celtic-Biscay Shelf,5387D,Styela clava,4.5,GAM,0.9187775718467509
-6,Celtic-Biscay Shelf,4GRZN,Phoronis hippocrepia,4.5,GAM,0.883113175233106
-6,Celtic-Biscay Shelf,32WFN,Cyclopterus lumpus,4.5,GAM,0.8741805923665525
-6,Celtic-Biscay Shelf,4HVTW,Pilumnus hirtellus,3.5,GAM,0.8803236245879694
+6,Celtic-Biscay Shelf,5387D,Styela clava,4.5,GAM,0.9188113829446412
+6,Celtic-Biscay Shelf,4GRZN,Phoronis hippocrepia,4.5,GAM,0.8836597588099105
+6,Celtic-Biscay Shelf,3JBV8,Halichoerus grypus,3.5,GAM,0.6018962992090338
+6,Celtic-Biscay Shelf,32WFN,Cyclopterus lumpus,2.5,GAM,0.8730873919360406
+6,Celtic-Biscay Shelf,4HVTW,Pilumnus hirtellus,1.5,GAM,0.880347708698756
 6,Celtic-Biscay Shelf,6WYS2,Sabella spallanzanii,0,GAM,0.9718405495736114
-6,Celtic-Biscay Shelf,ZJCF,Crisularia plumosa,0,GAM,0.8947883062849837
-6,Celtic-Biscay Shelf,TVBX,Chelon labrosus,0,GAM,0.8743324306787099
-6,Celtic-Biscay Shelf,43VGP,Molgula manhattensis,0,GAM,0.8186358045125111
-6,Celtic-Biscay Shelf,B29V,Agonus cataphractus,0,GAM,0.8105798101853117
+6,Celtic-Biscay Shelf,ZJCF,Crisularia plumosa,0,GAM,0.8948202452522418
+6,Celtic-Biscay Shelf,TVBX,Chelon labrosus,0,GAM,0.8792989614824082
+6,Celtic-Biscay Shelf,43VGP,Molgula manhattensis,0,GAM,0.8184526573729591
+6,Celtic-Biscay Shelf,B29V,Agonus cataphractus,0,GAM,0.8105023015554244
 6,Celtic-Biscay Shelf,4VRNP,Scolelepis bonnieri,0,GAM,0.8030945427912731
-6,Celtic-Biscay Shelf,SSBTH,Solieria chordalis,0,GAM,0.7524684019336255
-6,Celtic-Biscay Shelf,T8WJW,Thalassiosira nordenskioeldii,0,GAM,0.7404090870009874
-6,Celtic-Biscay Shelf,73P2T,Monocorophium sextonae,0,GAM,0.7331286243841899
+6,Celtic-Biscay Shelf,SSBTH,Solieria chordalis,0,GAM,0.760871349245832
+6,Celtic-Biscay Shelf,T8WJW,Thalassiosira nordenskioeldii,0,GAM,0.7401963530217504
+6,Celtic-Biscay Shelf,73P2T,Monocorophium sextonae,0,GAM,0.7324642540806722
 6,Celtic-Biscay Shelf,M9Y66,Caulacanthus okamurae,0,GAM,0.7273719224851698
 6,Celtic-Biscay Shelf,36PZC,Dipolydora quadrilobata,0,GAM,0.7134330315355868
-6,Celtic-Biscay Shelf,Q76B,Calyptraea chinensis,0,GAM,0.6965793494917977
-6,Celtic-Biscay Shelf,7CXK2,Tubificoides benedii,0,GAM,0.6891521215175522
-6,Celtic-Biscay Shelf,TRJJ4,Undaria pinnatifida,0,GAM,0.6671083123827688
-6,Celtic-Biscay Shelf,RZPNM,Porphyra umbilicalis,0,GAM,0.6625966722523716
-6,Celtic-Biscay Shelf,7D9J2,Tubificoides pseudogaster,0,GAM,0.637419061782974
-6,Celtic-Biscay Shelf,4L63D,Polydora cornuta,0,GAM,0.6288021045856019
-6,Celtic-Biscay Shelf,SHPG2,Rhizosolenia styliformis,0,GAM,0.5870622419104377
-6,Celtic-Biscay Shelf,4TV6Q,Sabellaria spinulosa,0,GAM,0.5747525567148136
-6,Celtic-Biscay Shelf,59K2N,Tubularia indivisa,0,GAM,0.5492039817441313
+6,Celtic-Biscay Shelf,Q76B,Calyptraea chinensis,0,GAM,0.6969870839270649
+6,Celtic-Biscay Shelf,7CXK2,Tubificoides benedii,0,GAM,0.6892276575702413
+6,Celtic-Biscay Shelf,RZPNM,Porphyra umbilicalis,0,GAM,0.6846173516858526
+6,Celtic-Biscay Shelf,TRJJ4,Undaria pinnatifida,0,GAM,0.6646821967794562
+6,Celtic-Biscay Shelf,7D9J2,Tubificoides pseudogaster,0,GAM,0.6377933948052253
+6,Celtic-Biscay Shelf,4L63D,Polydora cornuta,0,GAM,0.6355583957143174
+6,Celtic-Biscay Shelf,SHPG2,Rhizosolenia styliformis,0,GAM,0.5872062651127086
+6,Celtic-Biscay Shelf,4TV6Q,Sabellaria spinulosa,0,GAM,0.5757942119839992
+6,Celtic-Biscay Shelf,59K2N,Tubularia indivisa,0,GAM,0.5492284926087958
 6,Celtic-Biscay Shelf,7VBK3,Halisarca dujardinii,0,GAM,0.5323078183570664
 6,Celtic-Biscay Shelf,4RSPZ,Reptadeonella violacea,0,GAM,0.5174773741992558
 6,Celtic-Biscay Shelf,RWNKZ,Prorocentrum cordatum,0,GAM,0.5088778997990551
 6,Celtic-Biscay Shelf,BSN6,Alitta succinea,0,GAM,0.47131052225596193
 6,Celtic-Biscay Shelf,52F56,Sternaspis scutata,0,GAM,0.43479939635950876
-11,Black Sea,7FFK2,Vanellus spinosus,31.5,GAM,1.1908472890695583
+11,Black Sea,7FFK2,Vanellus spinosus,31.5,GAM,1.198973444615427
 11,Black Sea,9GQWD,Palaemon elegans,31.5,GAM,1.1258544167665214
-11,Black Sea,59435,Tritia neritea,25.5,GAM,1.1035226698518794
-11,Black Sea,4JJZC,Planiliza haematocheilus,22.5,GAM,0.9066853777420406
+11,Black Sea,59435,Tritia neritea,25.5,GAM,1.0847574659604344
+11,Black Sea,4JJZC,Planiliza haematocheilus,22.5,GAM,0.9099118925605967
 11,Black Sea,4TV6Q,Sabellaria spinulosa,19.5,decision rules,
 11,Black Sea,4CMHV,Parablennius incognitus,18.5,decision rules,
-11,Black Sea,44RHY,Mya arenaria,17.5,GAM,1.0087725114104784
-11,Black Sea,4LQXH,Pomatoschistus marmoratus,15,GAM,0.9614234289381667
 11,Black Sea,69QWD,Chelidonichthys lucerna,15,GAM,0.9118031355648419
-11,Black Sea,53WJY,Syngnathus abaster,10.5,GAM,0.9659357062826125
-11,Black Sea,7935Q,Rana dalmatina,10.5,GAM,0.9614810228331858
-11,Black Sea,6RW9X,Neogobius melanostomus,10.5,GAM,0.9005543329360903
-11,Black Sea,Q76B,Calyptraea chinensis,10.5,GAM,0.770775571924609
+11,Black Sea,44RHY,Mya arenaria,10.5,GAM,1.007384142994708
+11,Black Sea,7935Q,Rana dalmatina,10.5,GAM,0.9788017572517366
+11,Black Sea,53WJY,Syngnathus abaster,10.5,GAM,0.9627135257099074
+11,Black Sea,6RW9X,Neogobius melanostomus,10.5,GAM,0.9004462621821554
+11,Black Sea,Q76B,Calyptraea chinensis,10.5,GAM,0.7672767793478722
 11,Black Sea,YSGX,Coryphoblennius galerita,9.5,GAM,1.1856936645938112
+11,Black Sea,4LQXH,Pomatoschistus marmoratus,9,GAM,0.9246172741690034
 11,Black Sea,4HVTW,Pilumnus hirtellus,6,GAM,0.5693310460900665
-11,Black Sea,688WN,Atherina boyeri,4.5,GAM,0.8158824367902682
-11,Black Sea,5WJTR,Beroe ovata,0,GAM,0.6628710971185481
-13,Mediterranean Sea,7RTD2,Lamprohaminoea ovalis,31.5,GAM,2.1466149964276515
+11,Black Sea,688WN,Atherina boyeri,4.5,GAM,0.8125187923273012
+11,Black Sea,5WJTR,Beroe ovata,0,GAM,0.6528856090414172
+13,Mediterranean Sea,7RTD2,Lamprohaminoea ovalis,31.5,GAM,2.165601608985956
 13,Mediterranean Sea,6GHWY,Ergalatax junionae,31.5,GAM,1.6299296472971454
 13,Mediterranean Sea,TPTB,Charybdis hellerii,31.5,GAM,1.619388268119942
-13,Mediterranean Sea,6Z55C,Solea senegalensis,31.5,GAM,1.56141669908984
-13,Mediterranean Sea,6JWF2,Gafrarium savignyi,31.5,GAM,1.4531431704823665
-13,Mediterranean Sea,6T3K7,Opuntia elatior,31.5,GAM,1.441372917847727
-13,Mediterranean Sea,4P4YV,Pseudonereis anomala,31.5,GAM,1.4402561223417454
-13,Mediterranean Sea,MVLMW,Chthamalus stellatus,31.5,GAM,1.375132435269159
-13,Mediterranean Sea,36WJ4,Distaplia bermudensis,31.5,GAM,1.3471181353212336
-13,Mediterranean Sea,6XX9B,Schizoporella errata,31.5,GAM,1.3148058326721281
+13,Mediterranean Sea,6Z55C,Solea senegalensis,31.5,GAM,1.54380530938242
+13,Mediterranean Sea,4P4YV,Pseudonereis anomala,31.5,GAM,1.4798946351980997
+13,Mediterranean Sea,6JWF2,Gafrarium savignyi,31.5,GAM,1.4371411550906144
+13,Mediterranean Sea,6T3K7,Opuntia elatior,31.5,GAM,1.4073099723137314
+13,Mediterranean Sea,MVLMW,Chthamalus stellatus,31.5,GAM,1.377331964598726
+13,Mediterranean Sea,36WJ4,Distaplia bermudensis,31.5,GAM,1.3479755785511245
+13,Mediterranean Sea,6XX9B,Schizoporella errata,31.5,GAM,1.3150467457608883
 13,Mediterranean Sea,DCJ6,Anadara transversa,31.5,GAM,1.310017860415088
-13,Mediterranean Sea,RCDCN,Perforatus perforatus,31.5,GAM,1.3088757548670156
+13,Mediterranean Sea,RCDCN,Perforatus perforatus,31.5,GAM,1.3077935990553387
 13,Mediterranean Sea,LCHL9,Amphibalanus eburneus,31.5,GAM,1.3038787198301753
 13,Mediterranean Sea,4JK6F,Planocera ceratommata,31.5,GAM,1.29897288903909
+13,Mediterranean Sea,4FS5J,Phallusia nigra,31.5,GAM,1.2829117793139406
 13,Mediterranean Sea,38PCQ,Ecteinascidia turbinata,31.5,GAM,1.2809116856662466
-13,Mediterranean Sea,6YVDG,Sparisoma cretense,31.5,GAM,1.2626965285017937
-13,Mediterranean Sea,4CMHV,Parablennius incognitus,31.5,GAM,1.2621321470299274
-13,Mediterranean Sea,7CWT9,Truncatella subcylindrica,31.5,GAM,1.2553250570455279
-13,Mediterranean Sea,6Y7Y7,Scartella cristata,31.5,GAM,1.2516403828233003
-13,Mediterranean Sea,YSGX,Coryphoblennius galerita,31.5,GAM,1.2515579345827568
+13,Mediterranean Sea,THS7,Chama pacifica,31.5,GAM,1.2798662083363428
+13,Mediterranean Sea,6YVDG,Sparisoma cretense,31.5,GAM,1.2580374620148493
+13,Mediterranean Sea,4CMHV,Parablennius incognitus,31.5,GAM,1.2563819416425857
+13,Mediterranean Sea,YSGX,Coryphoblennius galerita,31.5,GAM,1.2548201557157168
+13,Mediterranean Sea,7CWT9,Truncatella subcylindrica,31.5,GAM,1.2525825442178198
+13,Mediterranean Sea,6Y7Y7,Scartella cristata,31.5,GAM,1.2497900638315576
 13,Mediterranean Sea,6ZBYD,Spondylus spinosus,31.5,GAM,1.2468406764855076
-13,Mediterranean Sea,4FS5J,Phallusia nigra,31.5,GAM,1.244639255708058
-13,Mediterranean Sea,7FFK2,Vanellus spinosus,31.5,GAM,1.2436282095165343
+13,Mediterranean Sea,7FFK2,Vanellus spinosus,31.5,GAM,1.2440321019980556
 13,Mediterranean Sea,72PX9,Lumbrineris perkinsi,31.5,GAM,1.2376929730982407
-13,Mediterranean Sea,3LY4N,Himantura uarnak,31.5,GAM,1.220472524084182
-13,Mediterranean Sea,3T7JW,Lepadogaster candolii,31.5,GAM,1.2177429772922383
+13,Mediterranean Sea,3LY4N,Himantura uarnak,31.5,GAM,1.2193108176259664
 13,Mediterranean Sea,QJZ24,Microeuraphia depressa,31.5,GAM,1.2167052773830735
-13,Mediterranean Sea,6MJMF,Hydroides dirampha,31.5,GAM,1.213786207003391
-13,Mediterranean Sea,6XMPJ,Sargocentron rubrum,31.5,GAM,1.1948322386488552
+13,Mediterranean Sea,3T7JW,Lepadogaster candolii,31.5,GAM,1.2139654686474848
+13,Mediterranean Sea,6MJMF,Hydroides dirampha,31.5,GAM,1.2107889890401866
+13,Mediterranean Sea,6XMPJ,Sargocentron rubrum,31.5,GAM,1.1949594563047925
 13,Mediterranean Sea,79VXT,Scarus ghobban,31.5,GAM,1.1937454648683223
-13,Mediterranean Sea,J98K,Atergatis roseus,31.5,GAM,1.1927354858875239
-13,Mediterranean Sea,N6PH,Branchiomma luctuosum,31.5,GAM,1.177383319991039
+13,Mediterranean Sea,42Z4T,Micromesistius poutassou,31.5,GAM,1.1864817903380984
+13,Mediterranean Sea,N6PH,Branchiomma luctuosum,31.5,GAM,1.1788690844474867
 13,Mediterranean Sea,5VWXQ,Atherinomorus forskalii,31.5,GAM,1.1707111812814337
-13,Mediterranean Sea,44RHY,Mya arenaria,31.5,GAM,1.1648444330286944
-13,Mediterranean Sea,42Z4T,Micromesistius poutassou,31.5,GAM,1.1647498243750527
 13,Mediterranean Sea,4BZB9,Pagellus bellottii,31.5,GAM,1.153392095305747
 13,Mediterranean Sea,4M2PP,Portunus segnis,31.5,GAM,1.1527758850082717
+13,Mediterranean Sea,4LQXH,Pomatoschistus marmoratus,31.5,GAM,1.1500926718201938
 13,Mediterranean Sea,6G5MZ,Epinephelus coioides,31.5,GAM,1.1489194837105194
-13,Mediterranean Sea,4LQXH,Pomatoschistus marmoratus,31.5,GAM,1.1470125201181374
-13,Mediterranean Sea,76G5K,Pempheris rhomboidea,31.5,GAM,1.1464566013530884
-13,Mediterranean Sea,9XW6F,Penaeus kerathurus,31.5,GAM,1.1463893565111716
-13,Mediterranean Sea,R2NP,Caranx crysos,31.5,GAM,1.1409187988098406
-13,Mediterranean Sea,SZDC,Cerithium scabridum,31.5,GAM,1.1371929877423101
-13,Mediterranean Sea,75CY5,Ostrea stentina,31.5,GAM,1.130322409147108
-13,Mediterranean Sea,THS7,Chama pacifica,31.5,GAM,1.128655117628468
+13,Mediterranean Sea,44RHY,Mya arenaria,31.5,GAM,1.14481122426942
+13,Mediterranean Sea,R2NP,Caranx crysos,31.5,GAM,1.140651440988354
+13,Mediterranean Sea,76G5K,Pempheris rhomboidea,31.5,GAM,1.1334503157948108
+13,Mediterranean Sea,SZDC,Cerithium scabridum,31.5,GAM,1.1327039572557294
+13,Mediterranean Sea,75CY5,Ostrea stentina,31.5,GAM,1.1287278715161597
+13,Mediterranean Sea,9XW6F,Penaeus kerathurus,31.5,GAM,1.1245336834207142
 13,Mediterranean Sea,6XPVZ,Saurida lessepsianus,31.5,GAM,1.115763787004592
-13,Mediterranean Sea,7B7ZG,Synaptula reciprocans,31.5,GAM,1.1152888950592477
-13,Mediterranean Sea,69QWD,Chelidonichthys lucerna,31.5,GAM,1.0994470883562677
-13,Mediterranean Sea,59435,Tritia neritea,31.5,GAM,1.098525885508214
-13,Mediterranean Sea,688WN,Atherina boyeri,31.5,GAM,1.0915960962986864
-13,Mediterranean Sea,6CY2M,Diplodus vulgaris,31.5,GAM,1.082052941084201
-13,Mediterranean Sea,3FZJF,Gibbula ardens,31.5,GAM,1.0812478391071958
-13,Mediterranean Sea,738Y7,Melibe viridis,31.5,GAM,1.07865725695659
-13,Mediterranean Sea,PS2Z,Calliostoma zizyphinum,31.5,GAM,1.0740147353126326
-13,Mediterranean Sea,MSSL,Brachidontes pharaonis,31.5,GAM,1.0655150320173494
+13,Mediterranean Sea,7B7ZG,Synaptula reciprocans,31.5,GAM,1.1069724870386033
+13,Mediterranean Sea,69QWD,Chelidonichthys lucerna,31.5,GAM,1.104079211857346
+13,Mediterranean Sea,59435,Tritia neritea,31.5,GAM,1.1017279686816195
+13,Mediterranean Sea,688WN,Atherina boyeri,31.5,GAM,1.090924788725127
+13,Mediterranean Sea,3FZJF,Gibbula ardens,31.5,GAM,1.0904271599501234
+13,Mediterranean Sea,6CY2M,Diplodus vulgaris,31.5,GAM,1.081611777494567
+13,Mediterranean Sea,PS2Z,Calliostoma zizyphinum,31.5,GAM,1.0740230197672087
+13,Mediterranean Sea,MSSL,Brachidontes pharaonis,31.5,GAM,1.0681106664409192
+13,Mediterranean Sea,738Y7,Melibe viridis,31.5,GAM,1.0555190113694508
 13,Mediterranean Sea,78LBQ,Pteragogus trispilus,31.5,GAM,1.0549278247710887
 13,Mediterranean Sea,4JP4M,Platycephalus indicus,31.5,GAM,1.0514680186067438
 13,Mediterranean Sea,4RSPZ,Reptadeonella violacea,31.5,GAM,1.042484579466072
+13,Mediterranean Sea,LY3S,Bivetiella cancellata,31.5,GAM,1.0319504940823347
 13,Mediterranean Sea,52CCT,Stephanolepis diaspros,31.5,GAM,1.03185043178578
-13,Mediterranean Sea,LY3S,Bivetiella cancellata,31.5,GAM,1.025701459989687
-13,Mediterranean Sea,53R5D,Symplegma brakenhielmi,27.5,GAM,1.2931740721307923
-13,Mediterranean Sea,76JN9,Pennaria disticha,27.5,GAM,1.0377297213902617
+13,Mediterranean Sea,53R5D,Symplegma brakenhielmi,27.5,GAM,1.2857208615406561
 13,Mediterranean Sea,TRZ5,Cheilodipterus novemstriatus,27.5,GAM,1.0353923458920782
-13,Mediterranean Sea,5ZYZX,Corbicula fluminalis,27,GAM,1.4573124706103007
+13,Mediterranean Sea,TVBX,Chelon labrosus,27.5,GAM,1.024536384786702
 13,Mediterranean Sea,446DR,Monocorophium insidiosum,27,GAM,0.9244616257004153
 13,Mediterranean Sea,3R8JQ,Kirkegaardia dorsobranchialis,27,GAM,
 13,Mediterranean Sea,4M3CW,Potamilla torelli,27,GAM,
-13,Mediterranean Sea,3P33V,Hypselodoris infucata,26.5,GAM,1.1475531026014556
 13,Mediterranean Sea,6D7D3,Diodora ruppellii,26.5,GAM,1.1452751448610945
 13,Mediterranean Sea,6L2HF,Gonioinfradens giardi,26.5,decision rules,
+13,Mediterranean Sea,6BMJM,Ctenogobius boleosoma,25.5,GAM,0.68726991673125
 13,Mediterranean Sea,66XQY,Anteaeolidiella lurana,24.5,GAM,1.259988265450267
-13,Mediterranean Sea,6GBJQ,Ercolania viridis,24.5,GAM,1.0684317552612115
-13,Mediterranean Sea,4YF8Y,Sparus aurata,24.5,GAM,1.0244418251280143
+13,Mediterranean Sea,4YF8Y,Sparus aurata,24.5,GAM,1.02423616949976
+13,Mediterranean Sea,8VC8J,Saron marmoratus,23,decision rules,
+13,Mediterranean Sea,J98K,Atergatis roseus,22.5,GAM,1.170812701536176
 13,Mediterranean Sea,552GG,Tayuva lilacina,22.5,GAM,1.133362479979864
-13,Mediterranean Sea,5WJTR,Beroe ovata,22.5,GAM,1.1270093896776008
-13,Mediterranean Sea,TVBX,Chelon labrosus,22.5,GAM,1.005462889795868
-13,Mediterranean Sea,6YMVB,Siganus luridus,22.5,GAM,1.0043992366340262
-13,Mediterranean Sea,773T8,Percnon gibbesi,22.5,GAM,1.002858591835649
-13,Mediterranean Sea,6HVS2,Ficopomatus enigmaticus,22.5,GAM,0.9936724215874916
-13,Mediterranean Sea,6TDDM,Ova canalifera,22.5,GAM,0.9815037171563149
-13,Mediterranean Sea,XRF9,Conomurex persicus,22.5,GAM,0.9450989938762395
-13,Mediterranean Sea,7QHBL,Bursatella leachii,22.5,GAM,0.9247875151961087
+13,Mediterranean Sea,3P33V,Hypselodoris infucata,22.5,GAM,1.1240454250918122
+13,Mediterranean Sea,5WJTR,Beroe ovata,22.5,GAM,1.120146099219997
+13,Mediterranean Sea,6YMVB,Siganus luridus,22.5,GAM,1.005023485738327
+13,Mediterranean Sea,773T8,Percnon gibbesi,22.5,GAM,1.003320449608743
+13,Mediterranean Sea,6HVS2,Ficopomatus enigmaticus,22.5,GAM,0.9935326520416214
+13,Mediterranean Sea,6TDDM,Ova canalifera,22.5,GAM,0.9804230195094042
+13,Mediterranean Sea,XRF9,Conomurex persicus,22.5,GAM,0.9458712976877053
 13,Mediterranean Sea,MB27H,Caulerpa taxifolia,22.5,GAM,0.8361972624495819
-13,Mediterranean Sea,LQ348,Asparagopsis armata,22.5,GAM,0.8317657144331952
 13,Mediterranean Sea,FNWY,Aplidium glabrum,22.5,decision rules,
+13,Mediterranean Sea,7FFDN,Vanderhorstia mertensi,21,decision rules,
 13,Mediterranean Sea,N7ZH7,Dictyota cyanoloma,21,decision rules,
+13,Mediterranean Sea,5ZYZX,Corbicula fluminalis,20,GAM,1.1714066490651436
 13,Mediterranean Sea,358C6,Diadumene lineata,20,GAM,1.032594122143951
 13,Mediterranean Sea,3YFLW,Matuta victor,20,GAM,1.010528588293773
 13,Mediterranean Sea,MMNXQ,Balanus trigonus,20,decision rules,
-13,Mediterranean Sea,VFD7,Ciona robusta,19.5,GAM,1.2008125926351034
-13,Mediterranean Sea,4KZVJ,Polyandrocarpa zorritensis,19.5,GAM,1.188295492424163
-13,Mediterranean Sea,4XPGQ,Siphonaria pectinata,19.5,GAM,1.1304881569188159
-13,Mediterranean Sea,4HVTW,Pilumnus hirtellus,19.5,GAM,1.1091051682052517
-13,Mediterranean Sea,4FS5C,Phallusia mammillata,19.5,GAM,1.0465292645545974
+13,Mediterranean Sea,VFD7,Ciona robusta,19.5,GAM,1.2155676575921748
+13,Mediterranean Sea,4XPGQ,Siphonaria pectinata,19.5,GAM,1.1319263286283665
+13,Mediterranean Sea,4HVTW,Pilumnus hirtellus,19.5,GAM,1.1100636955382714
+13,Mediterranean Sea,6GBJQ,Ercolania viridis,19.5,GAM,1.0684317552612115
+13,Mediterranean Sea,4FS5C,Phallusia mammillata,19.5,GAM,1.0466988706025695
 13,Mediterranean Sea,6YJBJ,Seriola fasciata,19.5,GAM,1.0442417785929146
 13,Mediterranean Sea,3KZ74,Herklotsichthys punctatus,19.5,GAM,1.0431126056815527
-13,Mediterranean Sea,3JBV8,Halichoerus grypus,19.5,decision rules,
 13,Mediterranean Sea,7CP97,Triacanthus biaculeatus,19.5,decision rules,
+13,Mediterranean Sea,8L46,Ablennes hians,19.5,decision rules,
 13,Mediterranean Sea,92RN,Acanthurus xanthopterus,19.5,decision rules,
 13,Mediterranean Sea,LY29,Biuve fulvipunctata,19.5,decision rules,
+13,Mediterranean Sea,MPMK,Botrylloides diegensis,18.5,GAM,1.1794398792539096
+13,Mediterranean Sea,7Q5KP,Antiopella cristata,18.5,GAM,1.0386118497622836
+13,Mediterranean Sea,YZCQ,Cotylorhiza erythraea,18.5,GAM,0.9525510573937702
 13,Mediterranean Sea,53873,Styela canopus,18.5,decision rules,
 13,Mediterranean Sea,6ZMPN,Stenothoe gallensis,18.5,decision rules,
-13,Mediterranean Sea,7FFDN,Vanderhorstia mertensi,18.5,decision rules,
-13,Mediterranean Sea,8VC8J,Saron marmoratus,18.5,decision rules,
 13,Mediterranean Sea,SDPG,Cephalopholis taeniops,18.5,decision rules,
-13,Mediterranean Sea,7935Q,Rana dalmatina,18,GAM,0.8440953967455063
-13,Mediterranean Sea,6YN5N,Siganus rivulatus,18,GAM,0.610341966037226
-13,Mediterranean Sea,SXTX7,Sphaerococcus coronopifolius,18,GAM,0.5880091778639437
-13,Mediterranean Sea,4CYRR,Paraleucilla magna,17.5,GAM,0.872066975246564
+13,Mediterranean Sea,7935Q,Rana dalmatina,18,GAM,0.8599266725594537
+13,Mediterranean Sea,6YN5N,Siganus rivulatus,18,GAM,0.6096353883137179
+13,Mediterranean Sea,7QHBL,Bursatella leachii,17.5,GAM,0.9247720486003823
 13,Mediterranean Sea,4L63Z,Polydora hoplura,17.5,decision rules,
-13,Mediterranean Sea,YZCQ,Cotylorhiza erythraea,17,GAM,0.92935852842889
 13,Mediterranean Sea,3XNGV,Malleus regula,17,decision rules,
 13,Mediterranean Sea,3QN26,Jassa slatteryi,16.5,GAM,0.9254115560042472
-13,Mediterranean Sea,84MWV,Chrysaora pseudoocellata,16,decision rules,
 13,Mediterranean Sea,9XW52,Penaeus aztecus,16,decision rules,
-13,Mediterranean Sea,MPMK,Botrylloides diegensis,15.5,GAM,1.1709601802643914
-13,Mediterranean Sea,7Q5KP,Antiopella cristata,15.5,GAM,1.036634214111282
+13,Mediterranean Sea,4KZVJ,Polyandrocarpa zorritensis,15.5,GAM,1.188295492424163
+13,Mediterranean Sea,TRJJ4,Undaria pinnatifida,15.5,GAM,1.042184675464786
 13,Mediterranean Sea,525XX,Stenothoe georgiana,15.5,decision rules,
-13,Mediterranean Sea,MPNZ,Botrylloides violaceus,15,GAM,1.9886145908020503
+13,Mediterranean Sea,MPNZ,Botrylloides violaceus,15,GAM,2.2163686336345414
 13,Mediterranean Sea,6NBLQ,Istiblennius meleagris,15,GAM,0.9132837478631584
 13,Mediterranean Sea,725YR,Leucos aula,15,decision rules,
 13,Mediterranean Sea,8YV5,Acanthopagrus bifasciatus,15,decision rules,
 13,Mediterranean Sea,BSN6,Alitta succinea,15,decision rules,
-13,Mediterranean Sea,S6DTJ,Pseudo-nitzschia australis,15,decision rules,
-13,Mediterranean Sea,6J77G,Fistularia commersonii,14.5,GAM,1.0019935527671786
-13,Mediterranean Sea,8L46,Ablennes hians,14.5,decision rules,
+13,Mediterranean Sea,6J77G,Fistularia commersonii,14.5,GAM,1.002298185467032
+13,Mediterranean Sea,YSDX,Coryphellina rubrolineata,14.5,decision rules,
 13,Mediterranean Sea,ZJCF,Crisularia plumosa,14,decision rules,
-13,Mediterranean Sea,N4VRP,Codium fragile,13.5,GAM,1.2035964080409445
-13,Mediterranean Sea,9GQWD,Palaemon elegans,13.5,GAM,1.0017768192446865
+13,Mediterranean Sea,N4VRP,Codium fragile,13.5,GAM,1.2034759790013723
+13,Mediterranean Sea,9GQWD,Palaemon elegans,13.5,GAM,1.0050648899035999
 13,Mediterranean Sea,4224W,Mesochaetopterus rogeri,13,decision rules,
-13,Mediterranean Sea,TRJJ4,Undaria pinnatifida,12.5,GAM,1.0232809996510037
 13,Mediterranean Sea,58N2C,Triconia umerus,12.5,decision rules,
 13,Mediterranean Sea,5WVDL,Calocalanus pavoninus,12,GAM,0.9467719623497288
 13,Mediterranean Sea,3F8NP,Gammogobius steinitzi,12,decision rules,
 13,Mediterranean Sea,456PK,Myra subgranulata,11.5,decision rules,
-13,Mediterranean Sea,6G5LM,Epinephelus caninus,10.5,GAM,1.0073564170431182
-13,Mediterranean Sea,5YHDK,Chromogobius zebratus,10.5,GAM,0.9880613321814824
-13,Mediterranean Sea,4VTWY,Scomberomorus commerson,10.5,GAM,0.9825447814891259
-13,Mediterranean Sea,3GW52,Goniobranchus annulatus,10.5,GAM,0.9758896257364938
-13,Mediterranean Sea,39NJT,Enchelycore anatina,10.5,GAM,0.9714856908226392
+13,Mediterranean Sea,5YHDK,Chromogobius zebratus,10.5,GAM,0.9934334620970275
+13,Mediterranean Sea,6G5LM,Epinephelus caninus,10.5,GAM,0.9915502983237016
+13,Mediterranean Sea,4VTWY,Scomberomorus commerson,10.5,GAM,0.9837145388267365
+13,Mediterranean Sea,39NJT,Enchelycore anatina,10.5,GAM,0.9713704983857683
 13,Mediterranean Sea,3JFLP,Halophila stipulacea,10.5,GAM,0.9685878350798951
-13,Mediterranean Sea,4LCTF,Polyophthalmus pictus,10.5,GAM,0.9662970598037741
-13,Mediterranean Sea,VV7H,Clavelina dellavallei,10.5,GAM,0.9569889696097738
-13,Mediterranean Sea,Q76B,Calyptraea chinensis,10.5,GAM,0.9554365364505453
-13,Mediterranean Sea,77FKP,Phyllorhiza punctata,10.5,GAM,0.9395591865506061
+13,Mediterranean Sea,4LCTF,Polyophthalmus pictus,10.5,GAM,0.9685335439691386
+13,Mediterranean Sea,3GW52,Goniobranchus annulatus,10.5,GAM,0.9659784415892317
+13,Mediterranean Sea,VV7H,Clavelina dellavallei,10.5,GAM,0.9580945668940897
+13,Mediterranean Sea,Q76B,Calyptraea chinensis,10.5,GAM,0.9561946512347574
+13,Mediterranean Sea,77FKP,Phyllorhiza punctata,10.5,GAM,0.9331003005915811
 13,Mediterranean Sea,663JW,Agetus typicus,10.5,GAM,0.9149300695758031
-13,Mediterranean Sea,6W6JT,Pomadasys incisus,10.5,GAM,0.890492377713555
+13,Mediterranean Sea,6W6JT,Pomadasys incisus,10.5,GAM,0.8887147747735685
+13,Mediterranean Sea,76JN9,Pennaria disticha,10.5,GAM,0.8757655486612178
 13,Mediterranean Sea,3RX94,Lagocephalus suezensis,10.5,GAM,0.8753343450934229
 13,Mediterranean Sea,4Z2MX,Sphyraena pinguis,10.5,GAM,0.8700142692077228
-13,Mediterranean Sea,48L55,Oculina patagonica,10.5,GAM,0.8571037505749048
+13,Mediterranean Sea,4CYRR,Paraleucilla magna,10.5,GAM,0.8697243813381014
+13,Mediterranean Sea,48L55,Oculina patagonica,10.5,GAM,0.858539783301327
 13,Mediterranean Sea,92PN,Acanthurus monroviae,10.5,GAM,0.8568584894283259
 13,Mediterranean Sea,5ZLQH,Coleusia signata,10.5,GAM,0.8524437351954388
 13,Mediterranean Sea,44M44,Murex forskoehlii,10.5,GAM,0.8456932399749697
 13,Mediterranean Sea,6DHDK,Dorvillea similis,10.5,GAM,0.8077882812189481
-13,Mediterranean Sea,FB5F,Aphanius fasciatus,10.5,GAM,0.7984298940665483
 13,Mediterranean Sea,D626,Amphistegina lobifera,10.5,GAM,0.7977321704917925
+13,Mediterranean Sea,FB5F,Aphanius fasciatus,10.5,GAM,0.7964485139436891
 13,Mediterranean Sea,7DLS5,Upeneus moluccensis,10.5,GAM,0.7927920094410668
 13,Mediterranean Sea,PX2G,Calocalanus plumulosus,10.5,GAM,0.7850147884900474
-13,Mediterranean Sea,7WLRT,Procambarus clarkii,10.5,GAM,0.774926231605597
 13,Mediterranean Sea,6WWSX,Rissoina bertholleti,10.5,GAM,0.7680271784349644
-13,Mediterranean Sea,BNXS,Alepes djedaba,10.5,GAM,0.7108149046441552
+13,Mediterranean Sea,BNXS,Alepes djedaba,10.5,GAM,0.7157985173330107
 13,Mediterranean Sea,FZX4,Aquilonastra burtoni,10.5,GAM,0.676410403119558
-13,Mediterranean Sea,4CP6R,Paracerceis sculpta,10.5,GAM,0.5870078896375239
+13,Mediterranean Sea,4CP6R,Paracerceis sculpta,10.5,GAM,0.5950697527268619
+13,Mediterranean Sea,3GW5Z,Goniobranchus obsoletus,10.5,decision rules,
+13,Mediterranean Sea,3JBV8,Halichoerus grypus,10.5,decision rules,
 13,Mediterranean Sea,6VWWD,Priacanthus sagittarius,10.5,decision rules,
+13,Mediterranean Sea,84MWV,Chrysaora pseudoocellata,10.5,decision rules,
 13,Mediterranean Sea,D58Q3,Hazeus ingressus,10.5,decision rules,
-13,Mediterranean Sea,6F5ZX,Elysia ornata,9.5,GAM,0.5670057720047782
-13,Mediterranean Sea,YSDX,Coryphellina rubrolineata,7.5,GAM,
-13,Mediterranean Sea,SXGX,Cereus pedunculatus,6,GAM,0.9303752932691955
-13,Mediterranean Sea,Z4FP,Crambe crambe,6,GAM,0.9204874458393763
-13,Mediterranean Sea,6WYS2,Sabella spallanzanii,6,GAM,0.891002965959762
+13,Mediterranean Sea,SXGX,Cereus pedunculatus,6,GAM,0.9314888352409876
+13,Mediterranean Sea,Z4FP,Crambe crambe,6,GAM,0.9205411589038727
+13,Mediterranean Sea,6WYS2,Sabella spallanzanii,6,GAM,0.890759275610594
 13,Mediterranean Sea,YNT5,Corycaeus clausi,6,GAM,0.8785701079347703
 13,Mediterranean Sea,6TNVH,Paracalanus nanus,6,GAM,0.8586274527055484
+13,Mediterranean Sea,49FLG,Oncaea mediterranea,6,GAM,0.8468057350695957
 13,Mediterranean Sea,4925M,Oithona plumifera,6,GAM,0.7807092704564561
-13,Mediterranean Sea,6K3WF,Fulvia fragilis,6,GAM,0.7591808497954536
-13,Mediterranean Sea,53WJY,Syngnathus abaster,6,GAM,0.7561939040769345
-13,Mediterranean Sea,4XDQP,Sillago suezensis,6,GAM,0.7403873456686821
+13,Mediterranean Sea,7WLRT,Procambarus clarkii,6,GAM,0.7590487146321069
+13,Mediterranean Sea,53WJY,Syngnathus abaster,6,GAM,0.7583844106419952
+13,Mediterranean Sea,6K3WF,Fulvia fragilis,6,GAM,0.7550579346069223
+13,Mediterranean Sea,4XDQP,Sillago suezensis,6,GAM,0.7486143592787862
 13,Mediterranean Sea,4WR9Q,Septifer cumingii,6,GAM,0.6811383540304128
-13,Mediterranean Sea,BSQH5,Watersipora subatra,6,GAM,0.6440768190524473
-13,Mediterranean Sea,M9ZRK,Caulerpa prolifera,6,GAM,0.6266269785947304
+13,Mediterranean Sea,6F5ZX,Elysia ornata,6,GAM,0.6653175074052261
+13,Mediterranean Sea,M9ZRK,Caulerpa prolifera,6,GAM,0.6261812466341324
 13,Mediterranean Sea,58MZR,Triconia dentipes,6,GAM,0.5830017948438204
 13,Mediterranean Sea,3NHYZ,Hymeniacidon perlevis,6,GAM,0.5789467140979462
 13,Mediterranean Sea,PX2R,Calocalanus tenuis,6,GAM,0.5722680967403069
 13,Mediterranean Sea,65RJW,Agetus flaccus,6,GAM,0.5555868450416227
 13,Mediterranean Sea,7DTG3,Urocorycaeus furcifer,6,GAM,0.5545405025637032
-13,Mediterranean Sea,3GW5Z,Goniobranchus obsoletus,6,GAM,0.5516299723189272
 13,Mediterranean Sea,7DM4K,Upeneus pori,6,GAM,0.4936677248316476
 13,Mediterranean Sea,3X99P,Macrorhynchia philippina,6,GAM,0.43571737122777293
 13,Mediterranean Sea,NTFJP,Galaxaura rugosa,6,GAM,0.42173851683555225
 13,Mediterranean Sea,34D2F,Decapterus russelli,6,GAM,0.35140862669131884
 13,Mediterranean Sea,53ML9,Syllidia armata,4.5,GAM,0.792007495196641
 13,Mediterranean Sea,4D6PW,Paranthura japonica,4.5,GAM,0.7707810792188792
-13,Mediterranean Sea,3RX8X,Lagocephalus sceleratus,4.5,GAM,0.7166862682120134
+13,Mediterranean Sea,3RX8X,Lagocephalus sceleratus,4.5,GAM,0.7174370701516324
 13,Mediterranean Sea,6YMS7,Sigambra parva,4.5,GAM,0.659686306293464
 13,Mediterranean Sea,CFJXC,Calocalanus pavo,4.5,GAM,
 13,Mediterranean Sea,TLVD,Champsodon nudivittis,4.5,GAM,
-13,Mediterranean Sea,49FLG,Oncaea mediterranea,3.5,GAM,0.8468057350695957
-13,Mediterranean Sea,57GHQ,Torquigener flavimaculosus,0,GAM,0.9435497669686842
-13,Mediterranean Sea,75SSX,Parupeneus forsskali,0,GAM,0.9386947841778077
+13,Mediterranean Sea,57GHQ,Torquigener flavimaculosus,0,GAM,0.9452958062432177
+13,Mediterranean Sea,75SSX,Parupeneus forsskali,0,GAM,0.9353650935852649
 13,Mediterranean Sea,3256V,Ctenocalanus vanus,0,GAM,0.9046915294390034
-13,Mediterranean Sea,3GQ9Z,Gobius xanthocephalus,0,GAM,0.8799347443117623
-13,Mediterranean Sea,6RVDM,Necora puber,0,GAM,0.8317958540519407
-13,Mediterranean Sea,6WVVY,Rhopilema nomadica,0,GAM,0.8316666654323639
-13,Mediterranean Sea,NPRJ,Bugula neritina,0,GAM,0.8229444645090661
-13,Mediterranean Sea,35864,Diadema setosum,0,GAM,0.722651498030023
-13,Mediterranean Sea,4PWV4,Pterois miles,0,GAM,0.7212234554638566
-13,Mediterranean Sea,FT9T,Apogonichthyoides pharaonis,0,GAM,0.6761128313698341
+13,Mediterranean Sea,3GQ9Z,Gobius xanthocephalus,0,GAM,0.873457111336896
+13,Mediterranean Sea,6WVVY,Rhopilema nomadica,0,GAM,0.83202200699071
+13,Mediterranean Sea,6RVDM,Necora puber,0,GAM,0.8255366011138981
+13,Mediterranean Sea,NPRJ,Bugula neritina,0,GAM,0.8249088959860807
+13,Mediterranean Sea,4PWV4,Pterois miles,0,GAM,0.7219114768747834
+13,Mediterranean Sea,35864,Diadema setosum,0,GAM,0.718756463016954
+13,Mediterranean Sea,FT9T,Apogonichthyoides pharaonis,0,GAM,0.6753862377729496
 13,Mediterranean Sea,52F56,Sternaspis scutata,0,GAM,0.6546417635273535
+13,Mediterranean Sea,3DJK6,Exaiptasia diaphana,0,GAM,0.6446569695418148
 13,Mediterranean Sea,4LQMJ,Pomadasys stridens,0,GAM,0.6396919908705352
-13,Mediterranean Sea,3DJK6,Exaiptasia diaphana,0,GAM,0.6365025746809814
-13,Mediterranean Sea,6RMTQ,Mobula mobular,0,GAM,0.62577416855564
+13,Mediterranean Sea,6RMTQ,Mobula mobular,0,GAM,0.6202742204866879
+13,Mediterranean Sea,SXTX7,Sphaerococcus coronopifolius,0,GAM,0.5884163570363266
 13,Mediterranean Sea,3KYK3,Herdmania momus,0,GAM,0.5857095317049646
+13,Mediterranean Sea,3HRQS,Gymnodinium catenatum,0,GAM,0.581535731931013
 13,Mediterranean Sea,783MS,Plotosus lineatus,0,GAM,0.5806300952890058
-13,Mediterranean Sea,3Y7LV,Marivagia stellata,0,GAM,0.5729873198781674
-13,Mediterranean Sea,3HRQS,Gymnodinium catenatum,0,GAM,0.5577123864875819
-13,Mediterranean Sea,4GRZN,Phoronis hippocrepia,0,GAM,0.5276899082641916
-13,Mediterranean Sea,53D7D,Suberites massa,0,GAM,0.4905254546358707
+13,Mediterranean Sea,3Y7LV,Marivagia stellata,0,GAM,0.5430469511224726
+13,Mediterranean Sea,4GRZN,Phoronis hippocrepia,0,GAM,0.5215546891450203
+13,Mediterranean Sea,53D7D,Suberites massa,0,GAM,0.49175283923846924
 13,Mediterranean Sea,46829,Nemipterus randalli,0,GAM,0.4777786170188872
 13,Mediterranean Sea,6J6V6,Fistularia petimba,0,GAM,0.4214647487379662
-14,Iberian Coastal,TRJJ4,Undaria pinnatifida,31.5,GAM,1.4331657488854046
-14,Iberian Coastal,MVLMW,Chthamalus stellatus,31.5,GAM,1.4154090067956948
+14,Iberian Coastal,TRJJ4,Undaria pinnatifida,31.5,GAM,1.4321465677079224
+14,Iberian Coastal,MVLMW,Chthamalus stellatus,31.5,GAM,1.4016353234819148
 14,Iberian Coastal,6W6JT,Pomadasys incisus,31.5,GAM,1.3351059750155774
 14,Iberian Coastal,Q76B,Calyptraea chinensis,31.5,GAM,1.2277893429708038
 14,Iberian Coastal,4GRD8,Phorcus sauciatus,31.5,GAM,1.184090191965924
-14,Iberian Coastal,N4VRP,Codium fragile,31.5,GAM,1.1744059713436648
-14,Iberian Coastal,9GQWD,Palaemon elegans,31.5,GAM,1.1707525282124709
-14,Iberian Coastal,4XPGQ,Siphonaria pectinata,31.5,GAM,1.1625982898017795
-14,Iberian Coastal,PS2Z,Calliostoma zizyphinum,31.5,GAM,1.1543390315401383
-14,Iberian Coastal,SXGX,Cereus pedunculatus,31.5,GAM,1.1413948666384053
-14,Iberian Coastal,59435,Tritia neritea,31.5,GAM,1.1224689524144673
-14,Iberian Coastal,PGMCT,Fucus serratus,31.5,GAM,1.0878236315761145
-14,Iberian Coastal,TVBX,Chelon labrosus,31.5,GAM,1.0453741132085932
+14,Iberian Coastal,9GQWD,Palaemon elegans,31.5,GAM,1.1698005604295416
+14,Iberian Coastal,4XPGQ,Siphonaria pectinata,31.5,GAM,1.163047542162083
+14,Iberian Coastal,N4VRP,Codium fragile,31.5,GAM,1.15826343090876
+14,Iberian Coastal,SXGX,Cereus pedunculatus,31.5,GAM,1.1550414357320746
+14,Iberian Coastal,PS2Z,Calliostoma zizyphinum,31.5,GAM,1.1507213255027124
+14,Iberian Coastal,59435,Tritia neritea,31.5,GAM,1.1223471131080096
+14,Iberian Coastal,PGMCT,Fucus serratus,31.5,GAM,1.0853935899264768
+14,Iberian Coastal,TVBX,Chelon labrosus,31.5,GAM,1.0540354723462844
 14,Iberian Coastal,36WJ4,Distaplia bermudensis,31.5,decision rules,
 14,Iberian Coastal,5387D,Styela clava,28.5,GAM,1.2744232082414215
-14,Iberian Coastal,44RHY,Mya arenaria,27.5,GAM,1.1470523056372808
-14,Iberian Coastal,6BVN8,Cynoscion regalis,24.5,GAM,
+14,Iberian Coastal,44RHY,Mya arenaria,27.5,GAM,1.179521395441891
 14,Iberian Coastal,N6PH,Branchiomma luctuosum,24,GAM,2.2610335591544026
-14,Iberian Coastal,3VNQM,Littorina obtusata,22.5,GAM,1.0406670169347534
-14,Iberian Coastal,6WYS2,Sabella spallanzanii,22.5,GAM,0.9789527954314533
-14,Iberian Coastal,YSGX,Coryphoblennius galerita,22.5,GAM,0.9552256400630054
-14,Iberian Coastal,4YF8Y,Sparus aurata,22.5,GAM,0.9160539998031166
-14,Iberian Coastal,SXTX7,Sphaerococcus coronopifolius,22.5,GAM,0.8904577507339787
+14,Iberian Coastal,4CMHV,Parablennius incognitus,23.5,decision rules,
+14,Iberian Coastal,6BVN8,Cynoscion regalis,23,GAM,
+14,Iberian Coastal,3VNQM,Littorina obtusata,22.5,GAM,1.0341500376821178
+14,Iberian Coastal,6WYS2,Sabella spallanzanii,22.5,GAM,0.981704631390511
+14,Iberian Coastal,YSGX,Coryphoblennius galerita,22.5,GAM,0.9527534837356265
+14,Iberian Coastal,4YF8Y,Sparus aurata,22.5,GAM,0.9160705776893945
+14,Iberian Coastal,RCDCN,Perforatus perforatus,22.5,GAM,0.9005857370882449
+14,Iberian Coastal,SXTX7,Sphaerococcus coronopifolius,22.5,GAM,0.8766139615311989
 14,Iberian Coastal,4HVTW,Pilumnus hirtellus,22.5,GAM,0.8423435748769194
-14,Iberian Coastal,7WLRT,Procambarus clarkii,22.5,GAM,0.8048873628991926
+14,Iberian Coastal,7WLRT,Procambarus clarkii,22.5,GAM,0.8166662927889559
 14,Iberian Coastal,N7ZH7,Dictyota cyanoloma,22.5,GAM,0.7692535531364832
 14,Iberian Coastal,M9Y66,Caulacanthus okamurae,22.5,decision rules,
-14,Iberian Coastal,LQ348,Asparagopsis armata,20.5,GAM,0.7935671772584981
 14,Iberian Coastal,38PCQ,Ecteinascidia turbinata,20.5,decision rules,
-14,Iberian Coastal,4CMHV,Parablennius incognitus,19.5,decision rules,
 14,Iberian Coastal,53WJY,Syngnathus abaster,19.5,decision rules,
 14,Iberian Coastal,6T3K7,Opuntia elatior,19.5,decision rules,
 14,Iberian Coastal,MPMK,Botrylloides diegensis,19.5,decision rules,
@@ -533,43 +530,42 @@ lme_id,lme_name,specieskey,species_name,weighted_em_status,model,growth
 14,Iberian Coastal,NPRJ,Bugula neritina,18.5,decision rules,
 14,Iberian Coastal,M9ZRK,Caulerpa prolifera,18,GAM,1.2775150313445347
 14,Iberian Coastal,7CWT9,Truncatella subcylindrica,17.5,decision rules,
+14,Iberian Coastal,K7PV,Baccharis spicata,17.5,decision rules,
 14,Iberian Coastal,MMNXQ,Balanus trigonus,17.5,decision rules,
 14,Iberian Coastal,4CYRR,Paraleucilla magna,14.5,decision rules,
+14,Iberian Coastal,4FS5C,Phallusia mammillata,14,GAM,0.7464226564159334
 14,Iberian Coastal,Z4FP,Crambe crambe,14,decision rules,
 14,Iberian Coastal,34TT2,Dentex canariensis,13.5,GAM,0.038037803394284635
-14,Iberian Coastal,4GRZN,Phoronis hippocrepia,12,decision rules,
 14,Iberian Coastal,LSKVH,Austrominius modestus,10.5,GAM,0.9149490766092235
-14,Iberian Coastal,42Z4T,Micromesistius poutassou,10.5,GAM,0.9020355568478161
-14,Iberian Coastal,RCDCN,Perforatus perforatus,10.5,GAM,0.8926079315559463
-14,Iberian Coastal,69QWD,Chelidonichthys lucerna,10.5,GAM,0.8666457472826633
-14,Iberian Coastal,6RVDM,Necora puber,10.5,GAM,0.8650980250946467
-14,Iberian Coastal,7Q5KP,Antiopella cristata,10.5,GAM,0.8573576082380754
-14,Iberian Coastal,3JBV8,Halichoerus grypus,10.5,GAM,0.8349229751511312
-14,Iberian Coastal,4FS5C,Phallusia mammillata,10.5,GAM,0.7464226564159334
+14,Iberian Coastal,42Z4T,Micromesistius poutassou,10.5,GAM,0.9019509190921332
+14,Iberian Coastal,69QWD,Chelidonichthys lucerna,10.5,GAM,0.8663405279167181
+14,Iberian Coastal,6RVDM,Necora puber,10.5,GAM,0.8644138851559628
+14,Iberian Coastal,7Q5KP,Antiopella cristata,10.5,GAM,0.8607827725388445
+14,Iberian Coastal,3JBV8,Halichoerus grypus,10.5,GAM,0.8337336607411681
 14,Iberian Coastal,6HVS2,Ficopomatus enigmaticus,10.5,GAM,0.5699486671252838
+14,Iberian Coastal,4GRZN,Phoronis hippocrepia,10.5,decision rules,
 14,Iberian Coastal,5BV6H,Watersipora subtorquata,10.5,decision rules,
 14,Iberian Coastal,VFD7,Ciona robusta,10.5,decision rules,
-14,Iberian Coastal,S6DTJ,Pseudo-nitzschia australis,7.5,GAM,0.7746699861404384
-14,Iberian Coastal,M9Y6S,Caulacanthus ustulatus,6,GAM,0.737377097798529
+14,Iberian Coastal,M9Y6S,Caulacanthus ustulatus,6,GAM,0.7368626201391587
+14,Iberian Coastal,4Z2GH,Sphoeroides pachygaster,6,GAM,0.6353899750970124
 14,Iberian Coastal,9XW6F,Penaeus kerathurus,6,GAM,0.5951534593121315
-14,Iberian Coastal,3T7JW,Lepadogaster candolii,6,GAM,0.5878459669113412
-14,Iberian Coastal,3GQ9Z,Gobius xanthocephalus,6,GAM,0.5505625427653554
-14,Iberian Coastal,6Z55C,Solea senegalensis,6,GAM,0.5089950567470712
-14,Iberian Coastal,6K3GC,Fundulus heteroclitus,6,GAM,0.3870167798310846
-14,Iberian Coastal,5D2L9,Zenopsis conchifer,4.5,GAM,0.7892507543970293
-14,Iberian Coastal,6CY2M,Diplodus vulgaris,3.5,GAM,0.7463804386640129
-14,Iberian Coastal,4Z2GH,Sphoeroides pachygaster,3.5,GAM,0.6346670394225202
-14,Iberian Coastal,3KP8C,Hemigrapsus takanoi,0,GAM,0.6100162823658775
-14,Iberian Coastal,7935Q,Rana dalmatina,0,GAM,0.5815598751548623
+14,Iberian Coastal,3T7JW,Lepadogaster candolii,6,GAM,0.5879859315669587
+14,Iberian Coastal,7935Q,Rana dalmatina,6,GAM,0.584699019682199
+14,Iberian Coastal,3GQ9Z,Gobius xanthocephalus,6,GAM,0.5529004127792758
+14,Iberian Coastal,6Z55C,Solea senegalensis,6,GAM,0.5062954127095433
+14,Iberian Coastal,6K3GC,Fundulus heteroclitus,6,GAM,0.38641030010069705
+14,Iberian Coastal,5D2L9,Zenopsis conchifer,4.5,GAM,0.7922289850484007
+14,Iberian Coastal,6CY2M,Diplodus vulgaris,3.5,GAM,0.7436090026334397
+14,Iberian Coastal,3KP8C,Hemigrapsus takanoi,0,GAM,0.6523448998041737
 50,Faroe Plateau,42Z4T,Micromesistius poutassou,21,decision rules,
 50,Faroe Plateau,32WFN,Cyclopterus lumpus,17.5,decision rules,
 50,Faroe Plateau,3JBV8,Halichoerus grypus,10.5,GAM,0.8253754313911639
-53,Norwegian Sea,564M4,Tharyx killariensis,31.5,GAM,1.3299883405411397
+53,Norwegian Sea,564M4,Tharyx killariensis,31.5,GAM,1.3300494111340841
 53,Norwegian Sea,PS2Z,Calliostoma zizyphinum,31.5,GAM,1.2243504576162934
 53,Norwegian Sea,PGHVY,Fucus distichus,31.5,GAM,1.1804452061744835
 53,Norwegian Sea,B29V,Agonus cataphractus,31.5,GAM,1.1505403316343799
 53,Norwegian Sea,SHPCB,Rhizosolenia setigera,31.5,GAM,1.0502811275133659
-53,Norwegian Sea,42Z4T,Micromesistius poutassou,30.5,GAM,0.9897687917365987
+53,Norwegian Sea,42Z4T,Micromesistius poutassou,30.5,GAM,0.9907724790586221
 53,Norwegian Sea,LBG2M,Apedinella radians,27,GAM,
 53,Norwegian Sea,52F56,Sternaspis scutata,27,decision rules,
 53,Norwegian Sea,PHYYY,Halosiphon tomentosus,23,decision rules,
@@ -577,7 +573,7 @@ lme_id,lme_name,specieskey,species_name,weighted_em_status,model,growth
 53,Norwegian Sea,36PZC,Dipolydora quadrilobata,22.5,GAM,0.9852156269941574
 53,Norwegian Sea,Q9CYR,Karlodinium veneficum,21,GAM,
 53,Norwegian Sea,3BT78,Euchone incolor,21,decision rules,
-53,Norwegian Sea,3JBV8,Halichoerus grypus,19.5,GAM,1.0201769316770126
+53,Norwegian Sea,3JBV8,Halichoerus grypus,19.5,GAM,1.0202542035251692
 53,Norwegian Sea,65BGC,Aetea truncata,19.5,decision rules,
 53,Norwegian Sea,79WZK,Schizoporella japonica,17.5,decision rules,
 53,Norwegian Sea,RWNKZ,Prorocentrum cordatum,17.5,decision rules,
@@ -589,42 +585,42 @@ lme_id,lme_name,specieskey,species_name,weighted_em_status,model,growth
 53,Norwegian Sea,4VRP9,Scolelepis korsuni,10.5,GAM,0.9582145221434621
 53,Norwegian Sea,RZPNM,Porphyra umbilicalis,10.5,GAM,0.9356711850590996
 53,Norwegian Sea,36PZF,Dipolydora socialis,10.5,GAM,0.9335121361809703
-53,Norwegian Sea,59K2N,Tubularia indivisa,10.5,GAM,0.9247554777494656
 53,Norwegian Sea,9GQWD,Palaemon elegans,10.5,GAM,0.9190404425442456
-53,Norwegian Sea,32WFN,Cyclopterus lumpus,10.5,GAM,0.9097985713300502
+53,Norwegian Sea,32WFN,Cyclopterus lumpus,10.5,GAM,0.9097280668697952
+53,Norwegian Sea,59K2N,Tubularia indivisa,10.5,GAM,0.9039687076363395
 53,Norwegian Sea,6WGQH,Pseudopotamilla reniformis,10.5,GAM,0.8201227834109136
 53,Norwegian Sea,NFCHP,Ectocarpus siliculosus,10.5,decision rules,
 53,Norwegian Sea,Q9BCD,Karenia mikimotoi,8,GAM,0.6128814794827719
 53,Norwegian Sea,53ML9,Syllidia armata,4.5,GAM,0.7901883006429646
-53,Norwegian Sea,L9NW8,Alexandrium tamarense,4.5,GAM,
-53,Norwegian Sea,7CXK2,Tubificoides benedii,2,GAM,1.0141905245083782
+53,Norwegian Sea,7CXK2,Tubificoides benedii,0,GAM,0.9650321105917327
 53,Norwegian Sea,N4VRP,Codium fragile,0,GAM,0.9130869933158833
-53,Norwegian Sea,3VNQM,Littorina obtusata,0,GAM,0.7874089596315368
+53,Norwegian Sea,3VNQM,Littorina obtusata,0,GAM,0.790155104679714
 53,Norwegian Sea,T8WJW,Thalassiosira nordenskioeldii,0,GAM,0.7018576818176526
 53,Norwegian Sea,472YS,Nephtys ciliata,0,GAM,0.7004550797252732
-53,Norwegian Sea,PGMCT,Fucus serratus,0,GAM,0.5897172540545677
+53,Norwegian Sea,L9NW8,Alexandrium tamarense,0,GAM,0.6864749907482864
+53,Norwegian Sea,PGMCT,Fucus serratus,0,GAM,0.5937300312692606
 53,Norwegian Sea,QSCF,Caprella mutica,0,GAM,0.36655484008004546
-54,Barents Sea,T8WJW,Thalassiosira nordenskioeldii,31.5,GAM,1.6384831374703652
-54,Barents Sea,PGMCT,Fucus serratus,31.5,GAM,1.2274685448196625
+54,Barents Sea,T8WJW,Thalassiosira nordenskioeldii,31.5,GAM,1.6383388033130544
+54,Barents Sea,PGMCT,Fucus serratus,31.5,GAM,1.2261473383328256
 54,Barents Sea,LWMWN,Asterionellopsis glacialis,31.5,GAM,1.1950895627397216
-54,Barents Sea,PHYYY,Halosiphon tomentosus,31.5,GAM,1.1749132198926997
+54,Barents Sea,NFCHP,Ectocarpus siliculosus,31.5,GAM,1.190516044882313
 54,Barents Sea,RZPNM,Porphyra umbilicalis,31.5,GAM,1.172835266428043
-54,Barents Sea,NFCHP,Ectocarpus siliculosus,31.5,GAM,1.1675312129964808
-54,Barents Sea,3JBV8,Halichoerus grypus,31.5,GAM,1.1541881921797925
-54,Barents Sea,42Z4T,Micromesistius poutassou,31.5,GAM,1.1488634038949408
-54,Barents Sea,44RHY,Mya arenaria,31.5,GAM,1.1321926117623173
+54,Barents Sea,PHYYY,Halosiphon tomentosus,31.5,GAM,1.1695941024631171
+54,Barents Sea,3JBV8,Halichoerus grypus,31.5,GAM,1.1550032116996785
+54,Barents Sea,42Z4T,Micromesistius poutassou,31.5,GAM,1.1483616455277166
+54,Barents Sea,44RHY,Mya arenaria,31.5,GAM,1.1305764834125718
+54,Barents Sea,PGJ56,Fucus evanescens,31.5,GAM,1.0513847314786207
 54,Barents Sea,7CXK2,Tubificoides benedii,31.5,GAM,1.0360779406563507
 54,Barents Sea,36PZC,Dipolydora quadrilobata,31.5,GAM,1.0339035496092828
-54,Barents Sea,32WFN,Cyclopterus lumpus,31.5,GAM,1.0271745044334673
+54,Barents Sea,32WFN,Cyclopterus lumpus,31.5,GAM,1.0273732520272891
 54,Barents Sea,59K2N,Tubularia indivisa,28,GAM,
-54,Barents Sea,PGJ56,Fucus evanescens,27.5,GAM,1.0238789082611928
-54,Barents Sea,472YS,Nephtys ciliata,22.5,GAM,1.1042388145661655
-54,Barents Sea,3VNQM,Littorina obtusata,22.5,GAM,1.00336514931249
+54,Barents Sea,PGHVY,Fucus distichus,27,GAM,
+54,Barents Sea,472YS,Nephtys ciliata,22.5,GAM,1.1037365904248473
+54,Barents Sea,3VNQM,Littorina obtusata,22.5,GAM,0.9989859038121202
 54,Barents Sea,L9NRY,Alexandrium minutum,21,GAM,0.7541281883025324
 54,Barents Sea,3BT78,Euchone incolor,21,decision rules,
 54,Barents Sea,B29V,Agonus cataphractus,21,decision rules,
 54,Barents Sea,4VZML,Scruparia ambigua,19.5,decision rules,
-54,Barents Sea,PGHVY,Fucus distichus,15,GAM,
 54,Barents Sea,3HRPR,Gymnodinium aureolum,15,decision rules,
 54,Barents Sea,MV9KS,Coscinodiscus wailesii,14.5,decision rules,
 54,Barents Sea,4VRP9,Scolelepis korsuni,13.5,GAM,0.9084441785048529
@@ -635,13 +631,13 @@ lme_id,lme_name,specieskey,species_name,weighted_em_status,model,growth
 54,Barents Sea,6WGQH,Pseudopotamilla reniformis,10.5,GAM,0.6373809426943021
 54,Barents Sea,53ML9,Syllidia armata,10.5,decision rules,
 54,Barents Sea,TB5V,Chaetoceros lorenzianus,10.5,decision rules,
+54,Barents Sea,NFDLC,Dinobryon faculiferum,6,GAM,0.6330253115842907
+54,Barents Sea,VJY5B,Lessardia elongata,4.5,GAM,0.694315547682757
 54,Barents Sea,QSCF,Caprella mutica,2.5,GAM,0.6985308740547251
-54,Barents Sea,VJY5B,Lessardia elongata,0,GAM,0.694315547682757
 54,Barents Sea,SHPCB,Rhizosolenia setigera,0,GAM,0.667451850847167
-54,Barents Sea,NFDLC,Dinobryon faculiferum,0,GAM,0.6330253115842907
 54,Barents Sea,SHPG2,Rhizosolenia styliformis,0,GAM,0.610748845651022
 54,Barents Sea,36PZF,Dipolydora socialis,0,GAM,0.5808449200338855
-54,Barents Sea,RVKDP,Pronoctiluca pelagica,0,GAM,0.5754199347028808
+54,Barents Sea,RVKDP,Pronoctiluca pelagica,0,GAM,0.5484273182997799
 54,Barents Sea,RWNKZ,Prorocentrum cordatum,0,GAM,0.45762848322600863
 54,Barents Sea,Q9BCD,Karenia mikimotoi,0,GAM,0.27780624022609307
 54,Barents Sea,Q9CYR,Karlodinium veneficum,0,GAM,0.2555162059910122

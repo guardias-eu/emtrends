@@ -1,7 +1,7 @@
 species_key,species_name,lme_id,lme_name
 7Q5KP,Antiopella cristata,14,Iberian Coastal
-LQ348,Asparagopsis armata,14,Iberian Coastal
 LSKVH,Austrominius modestus,14,Iberian Coastal
+K7PV,Baccharis spicata,14,Iberian Coastal
 MMNXQ,Balanus trigonus,14,Iberian Coastal
 MPMK,Botrylloides diegensis,14,Iberian Coastal
 N6PH,Branchiomma luctuosum,14,Iberian Coastal
@@ -43,7 +43,6 @@ RCDCN,Perforatus perforatus,14,Iberian Coastal
 4HVTW,Pilumnus hirtellus,14,Iberian Coastal
 6W6JT,Pomadasys incisus,14,Iberian Coastal
 7WLRT,Procambarus clarkii,14,Iberian Coastal
-S6DTJ,Pseudo-nitzschia australis,14,Iberian Coastal
 7935Q,Rana dalmatina,14,Iberian Coastal
 6WYS2,Sabella spallanzanii,14,Iberian Coastal
 4XPGQ,Siphonaria pectinata,14,Iberian Coastal
@@ -70,7 +69,6 @@ BSN6,Alitta succinea,6,Celtic-Biscay Shelf
 LCHL9,Amphibalanus eburneus,6,Celtic-Biscay Shelf
 7Q5KP,Antiopella cristata,6,Celtic-Biscay Shelf
 FNWY,Aplidium glabrum,6,Celtic-Biscay Shelf
-LQ348,Asparagopsis armata,6,Celtic-Biscay Shelf
 686FK,Asterocarpa humilis,6,Celtic-Biscay Shelf
 LSKVH,Austrominius modestus,6,Celtic-Biscay Shelf
 LWYX,Bispira polyomma,6,Celtic-Biscay Shelf
@@ -107,6 +105,7 @@ L26KD,Hemigrapsus sanguineus,6,Celtic-Biscay Shelf
 42Z4T,Micromesistius poutassou,6,Celtic-Biscay Shelf
 44JYJ,Mulinia lateralis,6,Celtic-Biscay Shelf
 44RHY,Mya arenaria,6,Celtic-Biscay Shelf
+48GMW,Ocinebrellus inornatus,6,Celtic-Biscay Shelf
 9GQWD,Palaemon elegans,6,Celtic-Biscay Shelf
 4CMHV,Parablennius incognitus,6,Celtic-Biscay Shelf
 RCDCN,Perforatus perforatus,6,Celtic-Biscay Shelf
@@ -150,7 +149,6 @@ SHPCB,Rhizosolenia setigera,6,Celtic-Biscay Shelf
 SXTX7,Sphaerococcus coronopifolius,6,Celtic-Biscay Shelf
 52F56,Sternaspis scutata,6,Celtic-Biscay Shelf
 7C6PW,Thecacera pennigera,6,Celtic-Biscay Shelf
-BSQH5,Watersipora subatra,6,Celtic-Biscay Shelf
 5BV6H,Watersipora subtorquata,6,Celtic-Biscay Shelf
 5D4CT,Zeuxo holdichi,6,Celtic-Biscay Shelf
 3JBV8,Halichoerus grypus,6,Celtic-Biscay Shelf
@@ -170,7 +168,6 @@ FB5F,Aphanius fasciatus,13,Mediterranean Sea
 FNWY,Aplidium glabrum,13,Mediterranean Sea
 FT9T,Apogonichthyoides pharaonis,13,Mediterranean Sea
 FZX4,Aquilonastra burtoni,13,Mediterranean Sea
-LQ348,Asparagopsis armata,13,Mediterranean Sea
 J98K,Atergatis roseus,13,Mediterranean Sea
 5VWXQ,Atherinomorus forskalii,13,Mediterranean Sea
 MMNXQ,Balanus trigonus,13,Mediterranean Sea
@@ -213,6 +210,7 @@ YSGX,Coryphoblennius galerita,13,Mediterranean Sea
 YZCQ,Cotylorhiza erythraea,13,Mediterranean Sea
 ZJCF,Crisularia plumosa,13,Mediterranean Sea
 3256V,Ctenocalanus vanus,13,Mediterranean Sea
+6BMJM,Ctenogobius boleosoma,13,Mediterranean Sea
 34D2F,Decapterus russelli,13,Mediterranean Sea
 35864,Diadema setosum,13,Mediterranean Sea
 358C6,Diadumene lineata,13,Mediterranean Sea
@@ -304,7 +302,6 @@ RCDCN,Perforatus perforatus,13,Mediterranean Sea
 4M2PP,Portunus segnis,13,Mediterranean Sea
 4M3CW,Potamilla torelli,13,Mediterranean Sea
 7WLRT,Procambarus clarkii,13,Mediterranean Sea
-S6DTJ,Pseudo-nitzschia australis,13,Mediterranean Sea
 4P4YV,Pseudonereis anomala,13,Mediterranean Sea
 78LBQ,Pteragogus trispilus,13,Mediterranean Sea
 4PWV4,Pterois miles,13,Mediterranean Sea
@@ -369,7 +366,6 @@ Z4FP,Crambe crambe,13,Mediterranean Sea
 SXTX7,Sphaerococcus coronopifolius,13,Mediterranean Sea
 52F56,Sternaspis scutata,13,Mediterranean Sea
 552GG,Tayuva lilacina,13,Mediterranean Sea
-BSQH5,Watersipora subatra,13,Mediterranean Sea
 3JBV8,Halichoerus grypus,13,Mediterranean Sea
 6VWWD,Priacanthus sagittarius,13,Mediterranean Sea
 32WFN,Cyclopterus lumpus,50,Faroe Plateau
@@ -426,7 +422,6 @@ BSN6,Alitta succinea,3,North Sea
 LBG2M,Apedinella radians,3,North Sea
 FNWY,Aplidium glabrum,3,North Sea
 GWSX,Artemisia princeps,3,North Sea
-LQ348,Asparagopsis armata,3,North Sea
 LWMWN,Asterionellopsis glacialis,3,North Sea
 LSKVH,Austrominius modestus,3,North Sea
 MMQ75,Balanus glandula,3,North Sea
@@ -486,6 +481,7 @@ QJMH2,Megabalanus tintinnabulum,3,North Sea
 46FZP,Neodexiospira brasiliensis,3,North Sea
 6RW9X,Neogobius melanostomus,3,North Sea
 472YS,Nephtys ciliata,3,North Sea
+48GMW,Ocinebrellus inornatus,3,North Sea
 4924M,Oithona davisae,3,North Sea
 B3YKX,Pagurus longicarpus,3,North Sea
 9GQWD,Palaemon elegans,3,North Sea
@@ -539,7 +535,6 @@ VJY5B,Lessardia elongata,3,North Sea
 RWNKZ,Prorocentrum cordatum,3,North Sea
 SHPCB,Rhizosolenia setigera,3,North Sea
 7C6PW,Thecacera pennigera,3,North Sea
-BSQH5,Watersipora subatra,3,North Sea
 3JBV8,Halichoerus grypus,3,North Sea
 4L669,Polydora websteri,3,North Sea
 6YRDJ,Sinelobus vanhaareni,3,North Sea
@@ -615,6 +610,7 @@ L26KD,Hemigrapsus sanguineus,1,Baltic Sea
 9GQWD,Palaemon elegans,1,Baltic Sea
 4D4F3,Paranais frici,1,Baltic Sea
 4L63D,Polydora cornuta,1,Baltic Sea
+78832,Pontogammarus robustoides,1,Baltic Sea
 4NQJ3,Pseudocalanus elongatus,1,Baltic Sea
 7935Q,Rana dalmatina,1,Baltic Sea
 4RF6D,Rangia cuneata,1,Baltic Sea
